@@ -1,0 +1,2415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Cast List — Find Your Perfect Audition Material</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0D1B2A;
+  --blue: #1B4F8A;
+  --blue-mid: #2563AB;
+  --blue-light: #E8F0FA;
+  --blue-pale: #F4F7FC;
+  --gold: #C9993A;
+  --gold-light: #FDF6E9;
+  --teal: #0F7A6B;
+  --teal-light: #E2F4F1;
+  --coral: #C0442A;
+  --coral-light: #FAEAE7;
+  --purple: #5B3FA6;
+  --purple-light: #EEEAFA;
+  --ink: #1A1A2E;
+  --mid: #4A4A6A;
+  --muted: #8A8AAA;
+  --border: #DDE1ED;
+  --surface: #F9FAFB;
+  --white: #FFFFFF;
+  --shadow-sm: 0 1px 3px rgba(13,27,42,0.08), 0 1px 2px rgba(13,27,42,0.04);
+  --shadow-md: 0 4px 12px rgba(13,27,42,0.10), 0 2px 4px rgba(13,27,42,0.06);
+  --shadow-lg: 0 12px 32px rgba(13,27,42,0.12), 0 4px 8px rgba(13,27,42,0.06);
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-pill: 100px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--navy);
+  color: var(--ink);
+  min-height: 100vh;
+}
+
+/* ── TOP BAR ──────────────────────────────────────── */
+.topbar {
+  background: var(--navy);
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.logo-mark {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo-icon {
+  width: 32px; height: 32px;
+  background: var(--gold);
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 16px;
+}
+.logo-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: -0.3px;
+}
+.logo-text em { color: var(--gold); font-style: normal; }
+.topnav { display: flex; gap: 4px; }
+.topnav-btn {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: 'DM Sans', sans-serif;
+  color: rgba(255,255,255,0.6);
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+.topnav-btn:hover { color: var(--white); background: rgba(255,255,255,0.08); }
+.topnav-btn.active { color: var(--white); background: rgba(255,255,255,0.12); font-weight: 600; }
+.topbar-right { display: flex; align-items: center; gap: 10px; }
+.saved-pill {
+  display: flex; align-items: center; gap: 6px;
+  padding: 5px 12px;
+  background: rgba(201,153,58,0.15);
+  border: 1px solid rgba(201,153,58,0.3);
+  border-radius: var(--radius-pill);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--gold);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.saved-pill:hover { background: rgba(201,153,58,0.25); }
+.saved-count { font-weight: 700; }
+.beta-badge {
+  padding: 3px 8px;
+  background: rgba(201,153,58,0.2);
+  border: 1px solid rgba(201,153,58,0.4);
+  border-radius: var(--radius-pill);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--gold);
+  letter-spacing: 0.5px;
+}
+
+/* ── MAIN LAYOUT ──────────────────────────────────── */
+.main {
+  background: var(--surface);
+  min-height: calc(100vh - 60px);
+}
+.container { max-width: 920px; margin: 0 auto; padding: 2rem 1.5rem; }
+
+/* ── PAGE HEADER ─────────────────────────────────── */
+.page-header {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.page-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+.page-sub { font-size: 14px; color: var(--muted); }
+
+/* ── PANELS ──────────────────────────────────────── */
+.panel {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ── SECTION LABELS ──────────────────────────────── */
+.slabel {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.slabel::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+/* ── FORM ELEMENTS ───────────────────────────────── */
+.row { display: flex; gap: 12px; margin-bottom: 1rem; flex-wrap: wrap; }
+.field { flex: 1; min-width: 130px; }
+.field label { display: block; font-size: 12px; font-weight: 600; color: var(--mid); margin-bottom: 5px; }
+select, input[type=text] {
+  width: 100%; height: 38px; padding: 0 12px;
+  font-size: 13px; font-family: 'DM Sans', sans-serif;
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  background: var(--surface); color: var(--ink);
+  transition: all 0.15s; appearance: none;
+}
+select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%238A8AAA' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; padding-right: 32px; }
+select:focus, input:focus { outline: none; border-color: var(--blue-mid); box-shadow: 0 0 0 3px rgba(37,99,171,0.12); background: var(--white); }
+.divider { height: 1px; background: var(--border); margin: 1.25rem 0; }
+
+/* ── TOGGLE BUTTONS ──────────────────────────────── */
+.tg { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 1.25rem; }
+.tb {
+  padding: 6px 14px; font-size: 13px; font-weight: 500;
+  border: 1px solid var(--border); border-radius: var(--radius-pill);
+  background: var(--white); color: var(--mid);
+  cursor: pointer; font-family: 'DM Sans', sans-serif;
+  transition: all 0.15s;
+}
+.tb:hover { border-color: var(--blue-mid); color: var(--blue-mid); background: var(--blue-pale); }
+.tb.on { background: var(--blue); border-color: var(--blue); color: var(--white); font-weight: 600; box-shadow: var(--shadow-sm); }
+
+/* ── SEARCH BUTTON ───────────────────────────────── */
+.sbtn {
+  width: 100%; height: 46px;
+  background: linear-gradient(135deg, var(--blue) 0%, var(--blue-mid) 100%);
+  color: var(--white); border: none; border-radius: var(--radius-sm);
+  font-size: 15px; font-weight: 600; font-family: 'DM Sans', sans-serif;
+  cursor: pointer; margin-top: 8px;
+  transition: all 0.2s;
+  box-shadow: 0 2px 8px rgba(27,79,138,0.3);
+  letter-spacing: 0.2px;
+}
+.sbtn:hover { transform: translateY(-1px); box-shadow: 0 4px 16px rgba(27,79,138,0.4); }
+.sbtn:active { transform: translateY(0); }
+.sbtn:disabled { background: var(--border); box-shadow: none; cursor: not-allowed; transform: none; color: var(--muted); }
+
+/* ── RESULT CARDS ────────────────────────────────── */
+.rh { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+.rc { font-size: 13px; color: var(--muted); font-weight: 500; }
+.card {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.25rem;
+  margin-bottom: 1rem; box-shadow: var(--shadow-sm);
+  transition: all 0.2s;
+}
+.card:hover { border-color: #C5CDE8; box-shadow: var(--shadow-md); transform: translateY(-1px); }
+.ctop { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+.ctitle { font-family: 'Playfair Display', serif; font-size: 17px; font-weight: 700; color: var(--navy); line-height: 1.3; }
+.csub { font-size: 12px; color: var(--muted); margin-top: 4px; font-style: italic; }
+.bgs { display: flex; gap: 5px; flex-wrap: wrap; flex-shrink: 0; }
+.bg { font-size: 11px; padding: 3px 10px; border-radius: var(--radius-pill); font-weight: 600; white-space: nowrap; }
+.bg-blue { background: var(--blue-light); color: var(--blue); }
+.bg-teal { background: var(--teal-light); color: var(--teal); }
+.bg-amber { background: var(--gold-light); color: var(--gold); border: 1px solid rgba(201,153,58,0.2); }
+.bg-purple { background: var(--purple-light); color: var(--purple); }
+.bg-coral { background: var(--coral-light); color: var(--coral); }
+.bg-gray { background: var(--surface); color: var(--muted); border: 1px solid var(--border); }
+.bg-green { background: #E2F4E8; color: #166534; }
+.bg-verified { background: #E2F4E8; color: #166534; }
+.bg-unverified { background: var(--gold-light); color: var(--gold); }
+.bg-ai { background: var(--purple-light); color: var(--purple); }
+
+.igrid { display: grid; grid-template-columns: repeat(auto-fit,minmax(100px,1fr)); gap: 8px; margin: 12px 0; padding: 12px; background: var(--blue-pale); border-radius: var(--radius-sm); }
+.iitem label { display: block; font-size: 10px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; }
+.iitem span { font-size: 13px; color: var(--navy); font-weight: 600; }
+.syn { font-size: 13px; color: var(--mid); line-height: 1.65; margin: 6px 0; }
+.syn strong { color: var(--navy); font-weight: 600; }
+
+.cacts { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; align-items: center; }
+.obtn {
+  padding: 7px 14px; font-size: 12px; font-weight: 600;
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  background: var(--white); color: var(--mid);
+  cursor: pointer; font-family: 'DM Sans', sans-serif; transition: all 0.15s;
+}
+.obtn:hover { background: var(--surface); border-color: var(--blue-mid); color: var(--blue-mid); }
+.pbtn {
+  padding: 7px 14px; font-size: 12px; font-weight: 600;
+  border: none; border-radius: var(--radius-sm);
+  background: var(--navy); color: var(--white);
+  cursor: pointer; font-family: 'DM Sans', sans-serif; transition: all 0.15s;
+}
+.pbtn:hover { background: var(--blue); }
+.svbtn {
+  padding: 7px 12px; font-size: 12px; font-weight: 600;
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  background: var(--white); color: var(--muted);
+  cursor: pointer; font-family: 'DM Sans', sans-serif; transition: all 0.15s;
+  margin-left: auto;
+}
+.svbtn:hover { background: var(--gold-light); border-color: var(--gold); color: var(--gold); }
+.svbtn.onsv { background: var(--gold-light); border-color: var(--gold); color: var(--gold); }
+
+.xbtn {
+  background: none; border: none; font-size: 12px; font-weight: 600;
+  color: var(--blue-mid); cursor: pointer; padding: 0;
+  font-family: 'DM Sans', sans-serif; transition: color 0.15s;
+  display: flex; align-items: center; gap: 4px; margin-top: 8px;
+}
+.xbtn:hover { color: var(--blue); }
+.det {
+  margin-top: 10px; padding: 14px;
+  background: var(--blue-pale); border-radius: var(--radius-sm);
+  display: none; border: 1px solid var(--blue-light);
+}
+.det.open { display: block; }
+.det p { font-size: 13px; color: var(--mid); line-height: 1.6; margin: 5px 0; }
+.det strong { color: var(--navy); font-weight: 600; }
+
+/* ── CHAR / ROLE BLOCKS ──────────────────────────── */
+.cb {
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  padding: 12px 14px; margin-bottom: 10px; background: var(--blue-pale);
+}
+.cbh { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.cbl { font-size: 13px; font-weight: 700; color: var(--navy); }
+.rmv { background: none; border: none; font-size: 16px; color: var(--muted); cursor: pointer; padding: 0 2px; line-height: 1; }
+.rmv:hover { color: var(--coral); }
+.crow { display: flex; gap: 8px; flex-wrap: wrap; }
+.cf { flex: 1; min-width: 100px; }
+.cf label { display: block; font-size: 11px; font-weight: 600; color: var(--mid); margin-bottom: 4px; }
+.cf select { height: 34px; font-size: 12px; }
+.acbtn {
+  width: 100%; padding: 8px; font-size: 13px; font-weight: 600;
+  border: 1px dashed var(--blue-mid); border-radius: var(--radius-sm);
+  background: transparent; color: var(--blue-mid); cursor: pointer;
+  font-family: 'DM Sans', sans-serif; margin-top: 4px; transition: all 0.15s;
+}
+.acbtn:hover { background: var(--blue-light); }
+
+/* ── PILLS ───────────────────────────────────────── */
+.pill {
+  display: inline-flex; align-items: center;
+  background: var(--navy); color: rgba(255,255,255,0.85);
+  border-radius: var(--radius-pill); padding: 4px 12px;
+  font-size: 12px; font-weight: 500; margin: 2px 3px 2px 0;
+}
+.rtag {
+  font-size: 12px; background: var(--surface);
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  padding: 3px 9px; color: var(--mid); display: inline-block; margin: 2px;
+}
+
+/* ── AGE BADGE ───────────────────────────────────── */
+.abg {
+  font-size: 10px; font-weight: 800; font-family: 'DM Mono', monospace;
+  border-radius: 4px; padding: 2px 6px; border: 1.5px solid;
+  display: inline-block; margin-left: 6px; vertical-align: middle; letter-spacing: 0.5px;
+}
+.abg-G { border-color: var(--teal); color: var(--teal); }
+.abg-PG { border-color: var(--blue-mid); color: var(--blue-mid); }
+.abg-PG13 { border-color: var(--gold); color: var(--gold); }
+.abg-R { border-color: var(--coral); color: var(--coral); }
+
+/* ── PDF UPLOAD ──────────────────────────────────── */
+.pdrop {
+  border: 2px dashed var(--border); border-radius: var(--radius);
+  padding: 2.5rem; text-align: center; cursor: pointer;
+  transition: all 0.2s; position: relative;
+}
+.pdrop:hover, .pdrop.drag { border-color: var(--blue-mid); background: var(--blue-pale); }
+.pdrop-icon { font-size: 32px; margin-bottom: 10px; opacity: 0.5; }
+.pdrop-label { font-size: 15px; font-weight: 600; color: var(--navy); margin-bottom: 4px; }
+.pdrop-sub { font-size: 13px; color: var(--muted); }
+
+/* ── LOADING ─────────────────────────────────────── */
+.loading { text-align: center; padding: 3rem; color: var(--muted); font-size: 14px; }
+.spin {
+  display: inline-block; width: 22px; height: 22px;
+  border: 2px solid var(--border); border-top-color: var(--blue-mid);
+  border-radius: 50%; animation: spin 0.7s linear infinite;
+  margin-right: 8px; vertical-align: middle;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.empty { text-align: center; padding: 3rem; color: var(--muted); font-size: 14px; }
+.empty-icon { font-size: 32px; margin-bottom: 10px; opacity: 0.4; }
+
+/* ── SAVED PANEL ─────────────────────────────────── */
+.saved-panel-wrap { display: none; }
+.saved-panel-wrap.open { display: block; }
+.saved-overlay {
+  position: fixed; inset: 0; background: rgba(13,27,42,0.6);
+  z-index: 200; backdrop-filter: blur(4px);
+}
+.saved-drawer {
+  position: fixed; top: 0; right: 0; bottom: 0; width: 420px; max-width: 100%;
+  background: var(--white); z-index: 201; box-shadow: -8px 0 32px rgba(13,27,42,0.15);
+  display: flex; flex-direction: column;
+  animation: slideIn 0.25s ease;
+}
+@keyframes slideIn { from { transform: translateX(100%); } to { transform: translateX(0); } }
+.drawer-header {
+  padding: 1.5rem; border-bottom: 1px solid var(--border);
+  display: flex; justify-content: space-between; align-items: center;
+  background: var(--navy);
+}
+.drawer-title { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; color: var(--white); }
+.drawer-close { background: none; border: none; font-size: 22px; color: rgba(255,255,255,0.6); cursor: pointer; }
+.drawer-close:hover { color: var(--white); }
+.drawer-body { flex: 1; overflow-y: auto; padding: 1.25rem; }
+.saved-section-title { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin: 1rem 0 8px; }
+.sv-item {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 12px; background: var(--blue-pale); border-radius: var(--radius-sm);
+  margin-bottom: 6px; border: 1px solid var(--blue-light);
+}
+.sv-title { font-size: 13px; font-weight: 600; color: var(--navy); }
+.sv-sub { font-size: 12px; color: var(--muted); margin-top: 2px; font-style: italic; }
+.unsvbtn { background: none; border: none; font-size: 16px; color: var(--muted); cursor: pointer; flex-shrink: 0; }
+.unsvbtn:hover { color: var(--coral); }
+.drawer-empty { text-align: center; padding: 3rem 1rem; color: var(--muted); }
+.drawer-empty-icon { font-size: 40px; margin-bottom: 12px; opacity: 0.3; }
+
+/* ── INFO BOX ────────────────────────────────────── */
+.infobox {
+  background: var(--blue-pale); border-left: 3px solid var(--blue-mid);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 12px 14px; margin: 12px 0; font-size: 13px; color: var(--mid);
+}
+.infobox strong { color: var(--navy); }
+
+/* ── TAB CONTENT ─────────────────────────────────── */
+.tab-pane { display: none; }
+.tab-pane.active { display: block; }
+
+/* ── QUOTA BAR ───────────────────────────────────── */
+.quota-bar {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); padding: 10px 14px;
+  display: flex; align-items: center; gap: 12px; margin-bottom: 1rem;
+  font-size: 13px; color: var(--mid);
+}
+.quota-track {
+  flex: 1; height: 6px; background: var(--surface);
+  border-radius: 3px; overflow: hidden;
+}
+.quota-fill { height: 100%; background: var(--blue-mid); border-radius: 3px; transition: width 0.3s; }
+.quota-label { font-weight: 600; color: var(--navy); white-space: nowrap; font-size: 12px; }
+.quota-unlimited { color: var(--teal); font-weight: 700; }
+
+/* ── VERIFICATION BADGE ──────────────────────────── */
+.ver-badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: 11px; font-weight: 600; padding: 2px 8px;
+  border-radius: var(--radius-pill);
+}
+.ver-ai { background: #E8F0FA; color: var(--blue); }
+.ver-community { background: #E2F4E8; color: #166534; }
+.ver-unverified { background: var(--gold-light); color: var(--gold); }
+.ver-source { background: var(--purple-light); color: var(--purple); }
+
+/* ── CONTACT BUTTON ──────────────────────────────── */
+.contact-fab {
+  position: fixed; bottom: 28px; right: 28px; z-index: 150;
+  width: 52px; height: 52px; border-radius: 50%;
+  background: var(--navy); color: var(--white);
+  border: none; font-size: 22px; cursor: pointer;
+  box-shadow: 0 4px 16px rgba(13,27,42,0.3);
+  transition: all 0.2s; display: flex; align-items: center; justify-content: center;
+}
+.contact-fab:hover { background: var(--blue); transform: scale(1.08); }
+.modal-wrap { display: none; position: fixed; inset: 0; z-index: 300; }
+.modal-wrap.open { display: flex; align-items: center; justify-content: center; }
+.modal-overlay { position: absolute; inset: 0; background: rgba(13,27,42,0.6); backdrop-filter: blur(4px); }
+.modal {
+  position: relative; z-index: 1; background: var(--white); border-radius: 16px;
+  padding: 2rem; width: 100%; max-width: 480px; margin: 1rem;
+  box-shadow: var(--shadow-lg); animation: modalIn 0.2s ease;
+}
+@keyframes modalIn { from { opacity:0; transform:translateY(12px) scale(0.97);} to {opacity:1; transform:none;} }
+.modal-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.25rem; }
+.modal-title { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; color: var(--navy); }
+.modal-sub { font-size: 13px; color: var(--muted); margin-top: 4px; }
+.modal-close { background: none; border: none; font-size: 20px; color: var(--muted); cursor: pointer; margin-left: 1rem; flex-shrink: 0; }
+.modal-close:hover { color: var(--ink); }
+.form-group { margin-bottom: 1rem; }
+.form-group label { display: block; font-size: 12px; font-weight: 700; color: var(--mid); margin-bottom: 5px; text-transform: uppercase; letter-spacing: 0.5px; }
+.form-group select, .form-group input, .form-group textarea {
+  width: 100%; padding: 10px 12px; font-size: 14px; font-family: 'DM Sans', sans-serif;
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  background: var(--surface); color: var(--ink); transition: all 0.15s;
+}
+.form-group textarea { height: 110px; resize: vertical; line-height: 1.5; }
+.form-group select:focus, .form-group input:focus, .form-group textarea:focus {
+  outline: none; border-color: var(--blue-mid); box-shadow: 0 0 0 3px rgba(37,99,171,0.12); background: var(--white);
+}
+.form-row { display: flex; gap: 10px; }
+.form-row .form-group { flex: 1; min-width: 0; }
+.submit-btn {
+  width: 100%; height: 44px; background: linear-gradient(135deg, var(--blue) 0%, var(--blue-mid) 100%);
+  color: var(--white); border: none; border-radius: var(--radius-sm);
+  font-size: 14px; font-weight: 600; font-family: 'DM Sans', sans-serif;
+  cursor: pointer; transition: all 0.2s; box-shadow: 0 2px 8px rgba(27,79,138,0.3);
+}
+.submit-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 14px rgba(27,79,138,0.4); }
+.submit-btn:disabled { background: var(--border); box-shadow: none; cursor: not-allowed; transform: none; color: var(--muted); }
+.form-success { text-align: center; padding: 1.5rem 0; }
+.form-success-icon { font-size: 44px; margin-bottom: 12px; }
+.form-success-title { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+.form-success-sub { font-size: 14px; color: var(--muted); }
+.lib-notice {
+  background: var(--blue-pale); border: 1px solid var(--blue-light);
+  border-left: 3px solid var(--blue-mid); border-radius: var(--radius-sm);
+  padding: 14px 16px; margin-bottom: 1rem; display: flex; gap: 12px; align-items: flex-start;
+}
+.lib-notice-icon { font-size: 22px; flex-shrink: 0; }
+.lib-notice-text { font-size: 13px; color: var(--mid); line-height: 1.6; }
+.lib-notice-text strong { color: var(--navy); }
+.qc-banner {
+  background: var(--teal-light); border: 1px solid rgba(15,122,107,0.2);
+  border-left: 3px solid var(--teal); border-radius: var(--radius-sm);
+  padding: 12px 14px; font-size: 13px; color: var(--teal); margin-bottom: 1rem;
+  display: flex; gap: 8px; align-items: center;
+}
+.qc-banner.warning { background: var(--gold-light); border-left-color: var(--gold); color: #7A5A10; }
+.qc-banner.improve { background: var(--teal-light); border-left-color: var(--teal); color: #0a5c4e; }
+.qc-banner.ambiguous { background: var(--purple-light); border-left-color: var(--purple); color: var(--purple); }
+
+/* ── CREDIT BANK ─────────────────────────────────── */
+.credit-bank {
+  background: linear-gradient(135deg, var(--navy) 0%, #1a3858 100%);
+  border-radius: var(--radius); padding: 14px 18px; margin-bottom: 1rem;
+  display: flex; align-items: center; gap: 16px; color: var(--white);
+  box-shadow: var(--shadow-sm); flex-wrap: wrap;
+}
+.credit-bank-section { display: flex; flex-direction: column; gap: 2px; }
+.credit-bank-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: rgba(255,255,255,0.5); }
+.credit-bank-value { font-family: 'DM Mono', monospace; font-size: 18px; font-weight: 600; color: var(--white); }
+.credit-bank-value.gold { color: var(--gold); }
+.credit-bank-divider { width: 1px; align-self: stretch; background: rgba(255,255,255,0.12); }
+.tier-pill {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 4px 10px; border-radius: var(--radius-pill);
+  font-size: 11px; font-weight: 700; letter-spacing: 0.4px;
+  background: rgba(201,153,58,0.15); color: var(--gold);
+  border: 1px solid rgba(201,153,58,0.3);
+}
+.tier-pill.member { background: rgba(255,255,255,0.08); color: rgba(255,255,255,0.7); border-color: rgba(255,255,255,0.15); }
+.tier-pill.contributor { background: rgba(15,122,107,0.2); color: #5fc6b4; border-color: rgba(15,122,107,0.4); }
+.tier-pill.reviewer { background: rgba(91,63,166,0.2); color: #b09dde; border-color: rgba(91,63,166,0.4); }
+.tier-pill.founding { background: rgba(201,153,58,0.2); color: var(--gold); border-color: rgba(201,153,58,0.5); }
+
+/* ── INFO POPOVER (edition profile) ───────────────── */
+.info-icon {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 18px; height: 18px; border-radius: 50%;
+  background: var(--blue-light); color: var(--blue-mid);
+  font-size: 11px; font-weight: 700; cursor: pointer;
+  border: none; font-family: 'DM Sans', sans-serif;
+  margin-left: 4px; vertical-align: middle; transition: all 0.15s;
+}
+.info-icon:hover { background: var(--blue); color: var(--white); }
+.popover {
+  display: none; position: absolute; z-index: 250;
+  background: var(--navy); color: var(--white);
+  border-radius: var(--radius-sm); padding: 14px 16px;
+  width: 320px; max-width: calc(100vw - 32px);
+  box-shadow: 0 12px 32px rgba(13,27,42,0.3);
+  font-size: 12px; line-height: 1.6;
+}
+.popover.open { display: block; }
+.popover-arrow { position: absolute; top: -6px; left: 16px; width: 12px; height: 12px; background: var(--navy); transform: rotate(45deg); }
+.popover-title { font-family: 'Playfair Display', serif; font-size: 14px; font-weight: 700; margin-bottom: 6px; color: var(--gold); }
+.popover-section { margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.1); }
+.popover-section-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: rgba(255,255,255,0.5); margin-bottom: 4px; }
+.popover-close { position: absolute; top: 8px; right: 10px; background: none; border: none; color: rgba(255,255,255,0.5); font-size: 16px; cursor: pointer; }
+.popover-close:hover { color: var(--white); }
+
+/* ── SAVED FOLDERS ───────────────────────────────── */
+.folder-tabs { display: flex; gap: 4px; flex-wrap: wrap; padding: 12px 16px 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.folder-tab {
+  padding: 6px 12px; font-size: 12px; font-weight: 500;
+  background: rgba(255,255,255,0.05); border: none; color: rgba(255,255,255,0.6);
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0; cursor: pointer;
+  font-family: 'DM Sans', sans-serif; transition: all 0.15s; margin-bottom: -1px;
+}
+.folder-tab:hover { background: rgba(255,255,255,0.08); color: var(--white); }
+.folder-tab.active { background: var(--white); color: var(--navy); font-weight: 600; }
+.folder-add-btn {
+  padding: 6px 12px; font-size: 12px; background: transparent;
+  border: 1px dashed rgba(255,255,255,0.3); color: rgba(255,255,255,0.6);
+  border-radius: var(--radius-sm); cursor: pointer; font-family: 'DM Sans', sans-serif;
+  margin-bottom: -1px;
+}
+.folder-add-btn:hover { color: var(--white); border-color: rgba(255,255,255,0.5); }
+
+/* ── PERSONAL NOTES ──────────────────────────────── */
+.notes-toggle {
+  font-size: 11px; color: var(--blue-mid); background: none; border: none;
+  cursor: pointer; padding: 2px 0; font-family: 'DM Sans', sans-serif; font-weight: 600;
+  display: inline-flex; align-items: center; gap: 4px; margin-top: 6px;
+}
+.notes-toggle:hover { color: var(--blue); }
+.notes-area {
+  display: none; margin-top: 8px; width: 100%;
+  padding: 10px 12px; font-size: 13px; font-family: 'DM Sans', sans-serif;
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  background: var(--gold-light); color: var(--ink); resize: vertical; min-height: 60px;
+}
+.notes-area.open { display: block; }
+
+/* ── ANTHOLOGY BANNER ────────────────────────────── */
+.anthology-banner {
+  background: linear-gradient(135deg, #2a1f3d 0%, var(--purple) 100%);
+  color: var(--white); border-radius: var(--radius);
+  padding: 16px 18px; margin-bottom: 1rem;
+  box-shadow: var(--shadow-md);
+}
+.anthology-banner h3 { font-family: 'Playfair Display', serif; font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+.anthology-list {
+  background: rgba(255,255,255,0.08); border-radius: var(--radius-sm);
+  padding: 10px 14px; margin-top: 10px;
+}
+.anthology-item {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 6px 0; font-size: 13px;
+}
+.anthology-item + .anthology-item { border-top: 1px solid rgba(255,255,255,0.1); }
+.anthology-item-title { font-weight: 600; }
+.anthology-item-pages { font-family: 'DM Mono', monospace; font-size: 11px; opacity: 0.7; }
+
+/* ── VERIFICATION FINGERPRINT ────────────────────── */
+.fingerprint-check {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); padding: 10px 14px; margin: 10px 0;
+  font-size: 12px;
+}
+.fingerprint-row {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 4px 0; gap: 12px;
+}
+.fingerprint-row + .fingerprint-row { border-top: 1px solid var(--border); }
+.fingerprint-label { color: var(--muted); font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: 0.3px; }
+.fingerprint-value { color: var(--ink); font-weight: 500; font-family: 'DM Mono', monospace; font-size: 11px; }
+.fingerprint-status.match { color: var(--teal); font-weight: 700; }
+.fingerprint-status.mismatch { color: var(--coral); font-weight: 700; }
+
+/* ── SHARE MODAL ─────────────────────────────────── */
+.share-link-box {
+  display: flex; gap: 8px; align-items: center; margin: 12px 0;
+  padding: 8px 10px; background: var(--surface);
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+}
+.share-link-input {
+  flex: 1; border: none; background: transparent; font-family: 'DM Mono', monospace;
+  font-size: 12px; color: var(--mid); padding: 4px;
+}
+.share-link-input:focus { outline: none; }
+.copy-btn {
+  padding: 6px 12px; font-size: 12px; background: var(--blue); color: var(--white);
+  border: none; border-radius: var(--radius-sm); cursor: pointer; font-family: 'DM Sans', sans-serif; font-weight: 600;
+}
+.copy-btn:hover { background: var(--blue-mid); }
+.copy-btn.copied { background: var(--teal); }
+.share-note {
+  font-size: 11px; color: var(--muted); padding: 10px 12px;
+  background: var(--gold-light); border-radius: var(--radius-sm);
+  border-left: 3px solid var(--gold); line-height: 1.5; margin-top: 12px;
+}
+
+/* ── CORRECTIONS ─────────────────────────────────── */
+.correct-btn {
+  background: none; border: none; color: var(--muted); cursor: pointer;
+  font-size: 11px; padding: 2px 6px; border-radius: 4px;
+  font-family: 'DM Sans', sans-serif; transition: all 0.15s;
+}
+.correct-btn:hover { background: var(--surface); color: var(--blue-mid); }
+
+/* ── COMPLETENESS BAR ────────────────────────────── */
+.completeness {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 11px; color: var(--muted); margin-top: 2px;
+}
+.completeness-track {
+  width: 60px; height: 4px; background: var(--surface);
+  border-radius: 2px; overflow: hidden;
+}
+.completeness-fill { height: 100%; background: var(--teal); border-radius: 2px; }
+.completeness-fill.low { background: var(--gold); }
+
+/* ── EDITION BADGE ───────────────────────────────── */
+.ed-badge {
+  display: inline-flex; align-items: center; gap: 5px;
+  background: var(--navy); color: rgba(255,255,255,0.85);
+  border-radius: var(--radius-sm); padding: 3px 10px;
+  font-size: 11px; font-weight: 600; font-family: 'DM Mono', monospace;
+  letter-spacing: 0.3px; margin: 2px 4px 2px 0;
+}
+.ed-badge.folio { background: #5B3329; }
+.ed-badge.quarto { background: #3D2B5C; }
+.ed-badge.acting { background: #0F4C3A; }
+.ed-badge.school { background: #154F7A; }
+.ed-badge.original { background: #1A3A5C; }
+.ed-badge.screenplay { background: #3A1A5C; }
+
+/* ── QC COMPARISON TABLE ─────────────────────────── */
+.qc-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 12px; }
+.qc-table th { background: var(--navy); color: rgba(255,255,255,0.7); padding: 6px 10px; text-align: left; font-weight: 600; font-size: 11px; letter-spacing: 0.5px; }
+.qc-table td { padding: 6px 10px; border-bottom: 1px solid var(--border); color: var(--mid); }
+.qc-table tr:last-child td { border-bottom: none; }
+.qc-table .better { color: var(--teal); font-weight: 700; }
+.qc-table .worse { color: var(--coral); font-weight: 700; }
+.qc-table .same { color: var(--muted); }
+
+/* ── EDITION VARIANCE NOTICE ─────────────────────── */
+.edition-variance {
+  background: var(--purple-light); border: 1px solid rgba(91,63,166,0.15);
+  border-left: 3px solid var(--purple); border-radius: var(--radius-sm);
+  padding: 12px 14px; margin: 10px 0; font-size: 13px; color: var(--purple);
+}
+.edition-variance strong { color: #3D2580; }
+/* ── RESPONSIVE ──────────────────────────────────── */
+@media (max-width: 600px) {
+  .topbar { padding: 0 1rem; }
+  .topnav-btn { padding: 6px 10px; font-size: 12px; }
+  .container { padding: 1.25rem 1rem; }
+  .saved-drawer { width: 100%; }
+  .contact-fab { bottom: 16px; right: 16px; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="logo-mark">
+    <div class="logo-icon">🎭</div>
+    <div class="logo-text">The <em>Cast List</em></div>
+    <span class="beta-badge">BETA</span>
+  </div>
+  <nav class="topnav" id="mainNav">
+    <button class="topnav-btn active" data-tab="mono">Monologue Finder</button>
+    <button class="topnav-btn" data-tab="scene">Scene Finder</button>
+    <button class="topnav-btn" data-tab="play">Play Finder</button>
+    <button class="topnav-btn" data-tab="upload">Upload a Script</button>
+  </nav>
+  <div class="topbar-right">
+    <div class="saved-pill" id="savedPillBtn">
+      <span>⭐</span>
+      <span>Saved</span>
+      <span class="saved-count" id="savedCountPill"></span>
+    </div>
+  </div>
+</div>
+
+<!-- SAVED DRAWER -->
+<div class="saved-panel-wrap" id="savedDrawer">
+  <div class="saved-overlay" id="savedOverlay"></div>
+  <div class="saved-drawer">
+    <div class="drawer-header">
+      <div class="drawer-title">⭐ Saved Items</div>
+      <button class="drawer-close" id="drawerClose">✕</button>
+    </div>
+    <div class="folder-tabs" id="folderTabs"></div>
+    <div class="drawer-body" id="drawerBody">
+      <div class="drawer-empty">
+        <div class="drawer-empty-icon">📌</div>
+        <div>No saved items yet.<br>Star a result to save it here.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="main">
+<div class="container">
+
+<!-- CREDIT BANK -->
+<div class="credit-bank">
+  <div class="credit-bank-section">
+    <span class="credit-bank-label">This month</span>
+    <span class="credit-bank-value" id="cbMonthly">30 / 30</span>
+  </div>
+  <div class="credit-bank-divider"></div>
+  <div class="credit-bank-section">
+    <span class="credit-bank-label">Earned credits</span>
+    <span class="credit-bank-value gold" id="cbEarned">0</span>
+  </div>
+  <div class="credit-bank-divider"></div>
+  <div class="credit-bank-section">
+    <span class="credit-bank-label">Tier</span>
+    <span><span class="tier-pill member" id="cbTier">Member</span></span>
+  </div>
+  <div class="credit-bank-divider"></div>
+  <div class="credit-bank-section">
+    <span class="credit-bank-label">Active contributions</span>
+    <span class="credit-bank-value" id="cbContrib">0</span>
+  </div>
+</div>
+
+<!-- ═══════ MONOLOGUE TAB ═══════ -->
+<div class="tab-pane active" id="pane-mono">
+  <div class="page-header">
+    <div class="page-title">Monologue Finder</div>
+    <div class="page-sub">Find audition monologues from real published plays, filtered to your character.</div>
+  </div>
+  <div class="panel">
+    <div class="slabel">Character demographics</div>
+    <div class="row">
+      <div class="field"><label>Gender</label>
+        <select id="m-gen"><option value="">Any gender</option><option>Woman / girl</option><option>Man / boy</option><option>Non-binary</option><option>Gender-neutral role</option></select></div>
+      <div class="field"><label>Age range</label>
+        <select id="m-age"><option value="">Any age</option><option>Child (under 12)</option><option>Teen (13–17)</option><option>Young adult (18–25)</option><option>Adult (26–40)</option><option>Middle-aged (41–60)</option><option>Senior (60+)</option></select></div>
+      <div class="field"><label>Race / ethnicity</label>
+        <select id="m-race"><option value="">Any / not specified</option><option>Black / African American</option><option>Latina/o/e</option><option>Asian / Asian American</option><option>Indigenous / Native American</option><option>White / European American</option><option>Middle Eastern</option><option>South Asian</option><option>Mixed / Multiracial</option></select></div>
+    </div>
+    <div class="row" style="margin-bottom:0">
+      <div class="field"><label>Monologue length</label>
+        <select id="m-len"><option value="">Any length</option><option>Under 1 minute</option><option>1–2 minutes</option><option>2–3 minutes</option><option>3–5 minutes</option><option>5+ minutes</option></select></div>
+      <div class="field"><label>Keywords (optional)</label>
+        <input type="text" id="m-kw" placeholder="e.g. grief, mother, immigrant…"></div>
+    </div>
+    <div class="divider"></div>
+    <div class="slabel">Tone</div>
+    <div class="tg" id="tg-tone">
+      <button class="tb on" data-val="Comedic">Comedic</button>
+      <button class="tb" data-val="Dramatic">Dramatic</button>
+      <button class="tb" data-val="Serio-Comic">Serio-Comic</button>
+      <button class="tb" data-val="Tragicomic">Tragicomic</button>
+    </div>
+    <div class="slabel">Era</div>
+    <div class="tg" id="tg-era">
+      <button class="tb on" data-val="Contemporary">Contemporary</button>
+      <button class="tb" data-val="Modern (1900–1980)">Modern (1900–1980)</button>
+      <button class="tb" data-val="Classical">Classical</button>
+      <button class="tb" data-val="Shakespeare">Shakespeare</button>
+      <button class="tb" data-val="Restoration">Restoration</button>
+    </div>
+    <button class="sbtn" id="m-go">Find Monologues</button>
+  </div>
+  <div id="m-res"></div>
+</div>
+
+<!-- ═══════ SCENE TAB ═══════ -->
+<div class="tab-pane" id="pane-scene">
+  <div class="page-header">
+    <div class="page-title">Scene Finder</div>
+    <div class="page-sub">Find scenes for class, workshop, or audition from plays, films, and TV.</div>
+  </div>
+  <div class="panel">
+    <div class="slabel">Medium <small style="font-size:10px;font-weight:400;text-transform:none;letter-spacing:0;color:var(--muted);">— select one or more</small></div>
+    <div class="tg" id="tg-med">
+      <button class="tb on" data-val="Theater">🎭 Theater</button>
+      <button class="tb" data-val="Film">🎬 Film</button>
+      <button class="tb" data-val="TV">📺 TV</button>
+    </div>
+    <div class="slabel">Tone</div>
+    <div class="tg" id="tg-stone">
+      <button class="tb on" data-val="Dramatic">Dramatic</button>
+      <button class="tb" data-val="Comedic">Comedic</button>
+      <button class="tb" data-val="Serio-Comic">Serio-Comic</button>
+      <button class="tb" data-val="Heightened / Stylized">Heightened / Stylized</button>
+    </div>
+    <div class="slabel">Era</div>
+    <div class="tg" id="tg-sera">
+      <button class="tb on" data-val="Contemporary">Contemporary</button>
+      <button class="tb" data-val="Modern (1900–1980)">Modern (1900–1980)</button>
+      <button class="tb" data-val="Classical">Classical</button>
+      <button class="tb" data-val="Shakespeare">Shakespeare</button>
+    </div>
+    <div class="slabel">Scene length</div>
+    <div class="tg" id="tg-slen">
+      <button class="tb on" data-val="Any">Any length</button>
+      <button class="tb" data-val="Under 3 minutes">Under 3 min</button>
+      <button class="tb" data-val="3–5 minutes">3–5 min</button>
+      <button class="tb" data-val="5–8 minutes">5–8 min</button>
+      <button class="tb" data-val="8–12 minutes">8–12 min</button>
+      <button class="tb" data-val="12+ minutes">12+ min</button>
+    </div>
+    <div class="divider"></div>
+    <div class="slabel">Characters in the scene</div>
+    <div id="char-blocks"></div>
+    <button class="acbtn" id="add-char">+ Add another character</button>
+    <div class="divider"></div>
+    <div class="row" style="margin-bottom:0">
+      <div class="field"><label>Context / use</label>
+        <select id="s-ctx"><option value="">Any context</option><option>Audition scene (2 actors)</option><option>Classroom / workshop</option><option>Full production</option></select></div>
+      <div class="field"><label>Keywords (optional)</label>
+        <input type="text" id="s-kw" placeholder="e.g. parent-child, betrayal, reunion…"></div>
+    </div>
+    <button class="sbtn" id="s-go" style="margin-top:1rem">Find Scenes</button>
+  </div>
+  <div id="s-res"></div>
+</div>
+
+<!-- ═══════ PLAY FINDER TAB ═══════ -->
+<div class="tab-pane" id="pane-play">
+  <div class="page-header">
+    <div class="page-title">Play Finder</div>
+    <div class="page-sub">Find the right play for your production, class, or season — with cast, licensing, and production history.</div>
+  </div>
+  <div class="panel">
+    <div class="slabel">Type of work</div>
+    <div class="tg" id="tg-wtype">
+      <button class="tb on" data-val="Play">Play</button>
+      <button class="tb" data-val="Musical">Musical</button>
+      <button class="tb" data-val="Opera">Opera</button>
+      <button class="tb" data-val="Any">Any</button>
+    </div>
+    <div class="slabel">Tone / genre</div>
+    <div class="tg" id="tg-ptone">
+      <button class="tb on" data-val="Any">Any</button>
+      <button class="tb" data-val="Drama">Drama</button>
+      <button class="tb" data-val="Comedy">Comedy</button>
+      <button class="tb" data-val="Tragicomedy">Tragicomedy</button>
+      <button class="tb" data-val="Farce">Farce</button>
+      <button class="tb" data-val="Thriller / Mystery">Thriller / Mystery</button>
+      <button class="tb" data-val="Documentary / Verbatim">Documentary / Verbatim</button>
+    </div>
+    <div class="slabel">Era</div>
+    <div class="tg" id="tg-pera">
+      <button class="tb on" data-val="Any">Any</button>
+      <button class="tb" data-val="Contemporary (2000–present)">Contemporary</button>
+      <button class="tb" data-val="Modern (1900–1999)">Modern</button>
+      <button class="tb" data-val="Classical (pre-1900)">Classical</button>
+      <button class="tb" data-val="Shakespeare">Shakespeare</button>
+    </div>
+    <div class="divider"></div>
+    <div class="slabel">Cast</div>
+    <div class="tg" id="tg-cast">
+      <button class="tb on" data-val="Any">Any size</button>
+      <button class="tb" data-val="Solo (1 actor)">Solo</button>
+      <button class="tb" data-val="Small (2–5)">Small (2–5)</button>
+      <button class="tb" data-val="Medium (6–10)">Medium (6–10)</button>
+      <button class="tb" data-val="Large (11–20)">Large (11–20)</button>
+      <button class="tb" data-val="Ensemble (20+)">Ensemble (20+)</button>
+    </div>
+    <div class="slabel">Gender balance</div>
+    <div class="tg" id="tg-gbal">
+      <button class="tb on" data-val="Any">Any</button>
+      <button class="tb" data-val="Majority women / girls">Majority women</button>
+      <button class="tb" data-val="Majority men / boys">Majority men</button>
+      <button class="tb" data-val="Roughly balanced">Balanced</button>
+      <button class="tb" data-val="All women / girls">All women</button>
+      <button class="tb" data-val="All men / boys">All men</button>
+      <button class="tb" data-val="Gender-flexible casting">Gender-flexible</button>
+    </div>
+    <div class="divider"></div>
+    <div class="slabel">Required roles <small style="font-size:10px;font-weight:400;text-transform:none;letter-spacing:0;color:var(--muted);">— optional</small></div>
+    <div id="role-blocks"></div>
+    <button class="acbtn" id="add-role">+ Add a required role</button>
+    <div class="divider"></div>
+    <div class="slabel">Licensing & production</div>
+    <div class="row">
+      <div class="field"><label>School / educational license</label>
+        <select id="p-sch"><option value="">Not required</option><option value="yes">Must have school license</option><option value="pref">Prefer school license</option></select></div>
+      <div class="field"><label>School / youth version</label>
+        <select id="p-yv"><option value="">Not required</option><option value="yes">Must have youth version</option><option value="pref">Prefer youth version</option></select></div>
+      <div class="field"><label>Age / content rating</label>
+        <select id="p-rat"><option value="">Any</option><option value="G">G — All ages</option><option value="PG">PG — Parental guidance</option><option value="PG-13">PG-13 — Ages 13+</option><option value="R">R — Mature / Adult</option></select></div>
+    </div>
+    <div class="row">
+      <div class="field"><label>Last Broadway / Off-Bway</label>
+        <select id="p-rec"><option value="">Any</option><option value="5">Within last 5 years</option><option value="10">Within last 10 years</option><option value="20">Within last 20 years</option><option value="never">Never on Broadway</option><option value="classic">Classic / landmark</option></select></div>
+      <div class="field"><label>Playwright</label>
+        <input type="text" id="p-pw" placeholder="e.g. Lynn Nottage…"></div>
+      <div class="field"><label>Composer (musicals)</label>
+        <input type="text" id="p-comp" placeholder="e.g. Sondheim…"></div>
+    </div>
+    <div class="field" style="margin-bottom:0"><label>Keywords / themes</label>
+      <input type="text" id="p-kw" placeholder="e.g. race, family, immigration, grief…"></div>
+    <button class="sbtn" id="p-go" style="margin-top:1rem">Find Plays</button>
+  </div>
+  <div id="p-res"></div>
+</div>
+
+<!-- ═══════ UPLOAD TAB ═══════ -->
+<div class="tab-pane" id="pane-upload">
+  <div class="page-header">
+    <div class="page-title">Upload a Script</div>
+    <div class="page-sub">Upload any published play or screenplay. Claude will read it and catalogue every audition-suitable monologue and scene — building your personal searchable library.</div>
+  </div>
+  <div class="panel">
+    <div class="infobox">
+      <strong>How it works:</strong> Upload a PDF of any script. Claude identifies the work, extracts all monologues and scenes, and adds it to your personal library. If the play is already in The Cast List shared database, you get immediate personal access — and your upload helps us verify the quality of our existing data. If it's new to our database, your upload becomes a shared contribution.
+    </div>
+    <div style="background:var(--navy);border-radius:var(--radius-sm);padding:14px 16px;margin-bottom:1rem;display:flex;gap:16px;flex-wrap:wrap;">
+      <div style="flex:1;min-width:160px;">
+        <div style="font-size:11px;font-weight:700;color:rgba(255,255,255,0.4);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;">New to database</div>
+        <div style="font-size:13px;color:rgba(255,255,255,0.8);">✦ Counts as a contribution<br>✦ Enters shared library<br>✦ Earns you toward unlimited searches</div>
+      </div>
+      <div style="width:1px;background:rgba(255,255,255,0.1);"></div>
+      <div style="flex:1;min-width:160px;">
+        <div style="font-size:11px;font-weight:700;color:rgba(255,255,255,0.4);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;">Already in database</div>
+        <div style="font-size:13px;color:rgba(255,255,255,0.8);">📚 Added to your personal library<br>🔍 Helps verify data quality<br>⭐ Full scene &amp; monologue access</div>
+      </div>
+    </div>
+    <div style="margin-top:1.25rem">
+      <div class="pdrop" id="dropzone">
+        <div class="pdrop-icon">📄</div>
+        <div class="pdrop-label" id="drop-label">Click to upload a PDF</div>
+        <div class="pdrop-sub">or drag and drop · Text-based or scanned PDFs accepted</div>
+      </div>
+      <input type="file" id="pdf-in" accept=".pdf" style="display:none">
+    </div>
+    <div class="divider" style="margin-top:1.25rem"></div>
+    <div class="slabel">Edition details <small style="font-size:10px;font-weight:400;text-transform:none;letter-spacing:0;color:var(--muted);">— optional but recommended</small></div>
+    <div class="row">
+      <div class="field">
+        <label>Edition type</label>
+        <select id="up-edition-type" onchange="window._editionChange&&window._editionChange()">
+          <option value="">Unknown / not sure</option>
+          <optgroup label="Shakespeare">
+            <option value="first_folio">First Folio (1623)</option>
+            <option value="quarto">Quarto edition</option>
+            <option value="arden">Arden Shakespeare</option>
+            <option value="folger">Folger Shakespeare Library</option>
+            <option value="pelican">Pelican Shakespeare</option>
+            <option value="rsc">RSC Shakespeare</option>
+            <option value="oxford_shakespeare">Oxford Shakespeare</option>
+            <option value="norton_shakespeare">Norton Shakespeare</option>
+            <option value="cambridge">Cambridge Shakespeare</option>
+            <option value="riverside">Riverside Shakespeare</option>
+            <option value="no_fear">No Fear Shakespeare</option>
+            <option value="shakespeare_made_easy">Shakespeare Made Easy</option>
+            <option value="other_shakespeare">Other Shakespeare edition</option>
+          </optgroup>
+          <optgroup label="Translation (for Chekhov, Ibsen, Molière, Greeks, etc.)">
+            <option value="trans_columbus">Translated by Curt Columbus</option>
+            <option value="trans_mamet">Translated/adapted by David Mamet</option>
+            <option value="trans_ruhl">Translated/adapted by Sarah Ruhl</option>
+            <option value="trans_stoppard">Translated/adapted by Tom Stoppard</option>
+            <option value="trans_hampton">Translated by Christopher Hampton</option>
+            <option value="trans_schmidt">Translated by Paul Schmidt</option>
+            <option value="trans_friel">Translated/adapted by Brian Friel</option>
+            <option value="trans_frayn">Translated by Michael Frayn</option>
+            <option value="trans_bolt">Translated by Ranjit Bolt</option>
+            <option value="trans_fagles">Translated by Robert Fagles</option>
+            <option value="trans_carson">Translated by Anne Carson</option>
+            <option value="trans_wilbur">Translated by Richard Wilbur</option>
+            <option value="trans_other">Other translator (specify below)</option>
+          </optgroup>
+          <optgroup label="Classical / Pre-1900">
+            <option value="original_classical">Original published edition</option>
+            <option value="adapted_classical">Modern adaptation</option>
+          </optgroup>
+          <optgroup label="Contemporary &amp; Modern">
+            <option value="original_production">Original production script</option>
+            <option value="published_acting">Published acting edition</option>
+            <option value="revised">Revised edition</option>
+            <option value="school_edition">School / youth edition</option>
+            <option value="mti_concord">MTI / Concord licensed version</option>
+            <option value="dps">Dramatists Play Service edition</option>
+            <option value="tcg">TCG published edition</option>
+            <option value="other_licensed">Other licensed edition</option>
+          </optgroup>
+          <optgroup label="Screenplays &amp; TV">
+            <option value="shooting_script">Shooting script</option>
+            <option value="final_draft">Final draft / production draft</option>
+            <option value="published_screenplay">Published screenplay</option>
+            <option value="teleplay">Teleplay / TV script</option>
+          </optgroup>
+          <optgroup label="Custom (private to your library only)">
+            <option value="custom_directors_cut">My director's cut / production edit</option>
+            <option value="custom_school_performance">My school/community performance edit</option>
+            <option value="custom_other">Other custom version</option>
+          </optgroup>
+        </select>
+      </div>
+      <div class="field">
+        <label>Edition year / version</label>
+        <input type="text" id="up-edition-year" placeholder="e.g. 1974, 2nd ed., Rev. 2018…">
+      </div>
+    </div>
+    <div class="row" id="custom-edition-row" style="margin-bottom:0;display:none">
+      <div class="field" style="flex:2;min-width:220px">
+        <label>Custom edition name <small style="font-size:10px;color:var(--coral);font-weight:400;text-transform:none;letter-spacing:0">— private to your library</small></label>
+        <input type="text" id="up-custom-edition-name" placeholder="e.g. Sarah\'s Winter\'s Tale 2025 director cut">
+      </div>
+    </div>
+    <div class="row" id="custom-translator-row" style="margin-bottom:0;display:none">
+      <div class="field" style="flex:2;min-width:220px">
+        <label>Translator name</label>
+        <input type="text" id="up-custom-translator" placeholder="e.g. Carol Rocamora, Anne Bogart…">
+      </div>
+    </div>
+    <div class="row" style="margin-bottom:0">
+      <div class="field">
+        <label>Additional edition notes</label>
+        <input type="text" id="up-edition-notes" placeholder="e.g. with commentary, abridged for school use, director cut…">
+      </div>
+    </div>
+    <div id="pdf-res" style="margin-top:1.5rem"></div>
+  </div>
+  <div class="panel" style="background:var(--navy);border-color:var(--navy);">
+    <div style="color:rgba(255,255,255,0.5);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:12px;">Why upload?</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;">
+      <div style="background:rgba(255,255,255,0.06);border-radius:var(--radius-sm);padding:14px;">
+        <div style="font-size:20px;margin-bottom:8px;">📚</div>
+        <div style="font-size:13px;font-weight:600;color:var(--white);margin-bottom:4px;">Organize your library</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.5);">Every script you own, searchable in seconds.</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.06);border-radius:var(--radius-sm);padding:14px;">
+        <div style="font-size:20px;margin-bottom:8px;">🔓</div>
+        <div style="font-size:13px;font-weight:600;color:var(--white);margin-bottom:4px;">Unlock unlimited searches</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.5);">Upload 5 verified plays to remove your monthly search cap.</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.06);border-radius:var(--radius-sm);padding:14px;">
+        <div style="font-size:20px;margin-bottom:8px;">🌐</div>
+        <div style="font-size:13px;font-weight:600;color:var(--white);margin-bottom:4px;">Build the community</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.5);">Your uploads enrich the shared library for everyone.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div><!-- /container -->
+</div><!-- /main -->
+
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+(function(){
+'use strict';
+
+// ── State ─────────────────────────────────────────
+var S = {
+  tone:'Comedic', era:'Contemporary',
+  mediums:{'Theater':true},
+  sTone:'Dramatic', sEra:'Contemporary', sLen:'Any',
+  wType:'Play', pTone:'Any', pEra:'Any', cast:'Any', gbal:'Any'
+};
+// ── Saved items + folders ──────────────────────────
+var saved = [];
+var folders = ['All', 'Rep Book', 'Working On', 'TV Submissions', 'Audition Pack'];
+var folderActive = 'All';
+var savedFolderMap = {}; // {savedItemId: folderName}
+var savedNotes = {}; // {savedItemId: noteText}
+var chars = [], charCt = 0;
+var roles = [], roleCt = 0;
+
+// ── CREDIT BANK STATE ───────────────────────────────
+var monthlyCredits = 30;
+var monthlyCreditsRemaining = 30;
+var earnedCredits = 0;
+var activeContributions = 0;
+var lifetimeContributions = 0;
+var userTier = 'member';
+
+// ── SEARCH CACHE (24h TTL in production; in-memory for prototype) ──
+var searchCache = {};
+
+// ── ANALYTICS (PostHog stub for prototype) ─────────
+function trackEvent(name, props){
+  // In production: posthog.capture(name, props);
+  console.log('[analytics]', name, props||{});
+}
+
+// ── EDITION LABELS (for badges and popovers) ───────
+var EDITION_LABELS = {
+  first_folio: 'First Folio (1623)',
+  quarto: 'Quarto edition',
+  arden: 'Arden Shakespeare',
+  folger: 'Folger Shakespeare Library',
+  pelican: 'Pelican Shakespeare',
+  rsc: 'RSC Shakespeare',
+  oxford_shakespeare: 'Oxford Shakespeare',
+  norton_shakespeare: 'Norton Shakespeare',
+  cambridge: 'Cambridge Shakespeare',
+  riverside: 'Riverside Shakespeare',
+  no_fear: 'No Fear Shakespeare',
+  shakespeare_made_easy: 'Shakespeare Made Easy',
+  other_shakespeare: 'Other Shakespeare edition',
+  trans_columbus: 'Translated by Curt Columbus',
+  trans_mamet: 'Translated/adapted by David Mamet',
+  trans_ruhl: 'Translated/adapted by Sarah Ruhl',
+  trans_stoppard: 'Translated/adapted by Tom Stoppard',
+  trans_hampton: 'Translated by Christopher Hampton',
+  trans_schmidt: 'Translated by Paul Schmidt',
+  trans_friel: 'Translated/adapted by Brian Friel',
+  trans_frayn: 'Translated by Michael Frayn',
+  trans_bolt: 'Translated by Ranjit Bolt',
+  trans_fagles: 'Translated by Robert Fagles',
+  trans_carson: 'Translated by Anne Carson',
+  trans_wilbur: 'Translated by Richard Wilbur',
+  trans_other: 'Translation (other translator)',
+  original_classical: 'Original published edition',
+  adapted_classical: 'Modern adaptation',
+  original_production: 'Original production script',
+  published_acting: 'Published acting edition',
+  revised: 'Revised edition',
+  school_edition: 'School / youth edition',
+  mti_concord: 'MTI / Concord licensed version',
+  dps: 'Dramatists Play Service edition',
+  tcg: 'TCG published edition',
+  other_licensed: 'Other licensed edition',
+  shooting_script: 'Shooting script',
+  final_draft: 'Final draft',
+  published_screenplay: 'Published screenplay',
+  teleplay: 'Teleplay / TV script',
+  custom_directors_cut: "Director's cut / production edit",
+  custom_school_performance: 'School / community performance edit',
+  custom_other: 'Custom edition'
+};
+
+var EDITION_CSS = {
+  first_folio: 'folio', quarto: 'quarto', arden: 'folio', folger: 'folio',
+  pelican: 'folio', rsc: 'folio', oxford_shakespeare: 'folio',
+  norton_shakespeare: 'folio', cambridge: 'folio', riverside: 'folio',
+  no_fear: 'school', shakespeare_made_easy: 'school',
+  original_classical: 'original', adapted_classical: 'original',
+  original_production: 'original', published_acting: 'acting',
+  revised: 'acting', school_edition: 'school', mti_concord: 'acting',
+  dps: 'acting', tcg: 'acting', other_licensed: 'acting',
+  shooting_script: 'screenplay', final_draft: 'screenplay',
+  published_screenplay: 'screenplay', teleplay: 'screenplay',
+  custom_directors_cut: 'quarto', custom_school_performance: 'school',
+  custom_other: 'quarto'
+};
+
+function isCustomEdition(t){
+  return t && t.indexOf('custom_') === 0;
+}
+function isTranslation(t){
+  return t && (t.indexOf('trans_') === 0 || t === 'translation' || t === 'adaptation');
+}
+
+function editionBadge(edType, edYear, edNotes){
+  if(!edType && !edYear && !edNotes) return '';
+  var label = EDITION_LABELS[edType] || edType || 'Edition';
+  if(edYear) label += ' · '+edYear;
+  var cls = EDITION_CSS[edType] || '';
+  return '<span class="ed-badge '+cls+'">📖 '+esc(label)+'</span>';
+}
+
+// ── EDITION PROFILES (curated content; surfaced via ⓘ popovers) ──
+// In production these come from the canonical_editions_registry table
+var EDITION_PROFILES = {
+  first_folio: { title: 'First Folio (1623)', body: 'The earliest authoritative collection of Shakespeare\'s plays, published 7 years after his death. Contains the only known versions of 18 plays including Macbeth, Twelfth Night, and The Tempest. Spelling and punctuation are 17th-century — best for scholarly work and traditionalist productions.' },
+  quarto: { title: 'Quarto editions', body: 'Earlier, smaller-format printings of individual plays released during Shakespeare\'s lifetime. Some Quartos differ substantially from the First Folio versions (Hamlet has three distinct early texts: Q1 "Bad" Quarto, Q2 "Good" Quarto, and the Folio). Useful for textual scholars; rarely the source for modern productions.' },
+  arden: { title: 'Arden Shakespeare (Third Series)', body: 'The most extensively annotated scholarly edition. Heavy textual apparatus comparing variant readings, with detailed introductions and footnotes. Best for directors and dramaturgs working on rigorous productions, or actors who want deep textual context.' },
+  folger: { title: 'Folger Shakespeare Library', body: 'Modernized spelling, generous footnotes, beginner-friendly layout. The standard for American high school and college classrooms. Includes scene-by-scene summaries and language notes — ideal for first-time Shakespeare actors.' },
+  pelican: { title: 'Pelican Shakespeare', body: 'A respected mid-tier scholarly edition with modernized spelling and accessible footnotes. Often used at the undergraduate level. More academic than Folger, less dense than Arden.' },
+  rsc: { title: 'RSC Shakespeare', body: 'Edited by Jonathan Bate and Eric Rasmussen, based on the First Folio rather than reconstructed eclectic texts. Production-focused — includes notes on staging history. Increasingly the choice for actors and directors.' },
+  no_fear: { title: 'No Fear Shakespeare', body: 'Side-by-side modern English "translation" of Shakespeare\'s text. Useful as a study aid for understanding the language. NOT appropriate as a performance text — actors must work from the original verse to capture meter, rhythm, and meaning.' },
+  shakespeare_made_easy: { title: 'Shakespeare Made Easy', body: 'Similar to No Fear — provides modern paraphrase alongside original text. Study aid only, not a performance script.' },
+  trans_columbus: { title: 'Curt Columbus translations (Chekhov)', body: 'American director and translator known for muscular, contemporary-sounding Chekhov. His translations preserve structural integrity while modernizing rhythms — an actor-friendly middle ground between literal translation and free adaptation.' },
+  trans_ruhl: { title: 'Sarah Ruhl translations/adaptations', body: 'Playwright Sarah Ruhl\'s versions tend toward poetic, emotionally accessible language while honoring the original\'s tone. Her Three Sisters and Vanya productions emphasize naturalism and contemporary emotional rhythms.' },
+  trans_mamet: { title: 'David Mamet translations/adaptations', body: 'Mamet\'s versions are aggressive, pared-down, and highly stylized — dialogue feels like Mamet, not Chekhov. Best for productions that want to push against tradition. Some find his versions controversial; many actors love them for their bite.' },
+  trans_stoppard: { title: 'Tom Stoppard translations/adaptations', body: 'Stoppard\'s adaptations (notably The Coast of Utopia, The Seagull) bring his trademark wit and intellectual rigor. Closer to free adaptation than literal translation in many cases.' },
+  trans_carson: { title: 'Anne Carson translations (Greek tragedy)', body: 'Poet and classicist — her translations of Sophocles, Euripides, and Aeschylus are spare, contemporary, and poetic. Often the choice for productions seeking a modern, urgent feel.' },
+  trans_fagles: { title: 'Robert Fagles translations (Greek tragedy)', body: 'Long the standard scholarly translation for Greek tragedy. Verse format, faithful to original meaning. More traditional than Carson; widely used in academic settings.' },
+  trans_wilbur: { title: 'Richard Wilbur translations (Molière)', body: 'The gold-standard verse translations of Molière into English rhymed couplets. Wilbur\'s versions preserve the wit, rhyme, and rhythm of the originals — actors universally recommend them.' },
+  trans_hampton: { title: 'Christopher Hampton translations', body: 'Prolific translator across French, German, and Russian drama. Reliable, performable versions; less stylized than poet-playwright translations.' },
+  trans_friel: { title: 'Brian Friel translations/adaptations', body: 'Irish playwright Friel\'s versions of Chekhov and Turgenev (notably Three Sisters, Uncle Vanya, A Month in the Country) bring an Irish lyrical sensibility while honoring the source.' },
+  no_fear: { title: 'No Fear Shakespeare', body: 'Side-by-side modern English "translation" of Shakespeare\'s text. Useful as a study aid for understanding the language. NOT appropriate as a performance text — actors must work from the original verse to capture meter, rhythm, and meaning.' },
+  custom_directors_cut: { title: 'Custom: Director\'s Cut', body: 'A user-uploaded production-specific edit. This version is private to the uploader\'s personal library only. It does not appear in shared search results and does not affect the canonical entry for this work.' },
+  custom_school_performance: { title: 'Custom: School/Community Performance', body: 'A user-uploaded edit for a specific school or community production. Private to the uploader.' },
+  custom_other: { title: 'Custom: User Edition', body: 'A user-uploaded custom version. Private to the uploader.' }
+};
+
+function showEditionPopover(editionType, anchorEl){
+  // Remove any existing popover
+  document.querySelectorAll('.popover.open').forEach(function(p){ p.classList.remove('open'); p.remove(); });
+  var profile = EDITION_PROFILES[editionType];
+  if(!profile){ profile = { title: EDITION_LABELS[editionType] || 'Edition', body: 'No additional context available for this edition.' }; }
+  var pop = document.createElement('div');
+  pop.className = 'popover open';
+  pop.innerHTML = '<button class="popover-close">✕</button>'+
+    '<div class="popover-arrow"></div>'+
+    '<div class="popover-title">'+esc(profile.title)+'</div>'+
+    '<div>'+esc(profile.body)+'</div>'+
+    '<div class="popover-section"><div class="popover-section-label">Note</div>'+
+    'This summary is curated to help you choose between editions. Your search results show the same monologues/scenes regardless of edition; the differences lie in the specific text, rhythms, and stage directions.</div>';
+  document.body.appendChild(pop);
+  var rect = anchorEl.getBoundingClientRect();
+  pop.style.top = (window.scrollY + rect.bottom + 8) + 'px';
+  pop.style.left = Math.min(window.innerWidth - 340, Math.max(16, rect.left)) + 'px';
+  pop.querySelector('.popover-close').addEventListener('click', function(){ pop.remove(); });
+  setTimeout(function(){
+    document.addEventListener('click', function dismissOnce(e){
+      if(!pop.contains(e.target) && e.target !== anchorEl){
+        pop.remove();
+        document.removeEventListener('click', dismissOnce);
+      }
+    });
+  }, 50);
+}
+window.showEditionPopover = showEditionPopover;
+
+// Helper to inject the ⓘ button next to an edition badge
+function editionInfoButton(editionType){
+  if(!editionType) return '';
+  return '<button class="info-icon" onclick="window.showEditionPopover(\''+editionType+'\', this)" title="What is this edition?">ⓘ</button>';
+}
+
+// ── Tab switching ─────────────────────────────────
+document.getElementById('mainNav').addEventListener('click', function(e){
+  var btn = e.target.closest('.topnav-btn');
+  if(!btn) return;
+  var tab = btn.dataset.tab;
+  document.querySelectorAll('.topnav-btn').forEach(function(b){ b.classList.remove('active'); });
+  document.querySelectorAll('.tab-pane').forEach(function(p){ p.classList.remove('active'); });
+  btn.classList.add('active');
+  document.getElementById('pane-'+tab).classList.add('active');
+  window.scrollTo(0,0);
+});
+
+// ── Single-select toggle groups ────────────────────
+var singleGroups = {
+  'tg-tone':'tone','tg-era':'era','tg-stone':'sTone','tg-sera':'sEra',
+  'tg-slen':'sLen','tg-wtype':'wType','tg-ptone':'pTone','tg-pera':'pEra',
+  'tg-cast':'cast','tg-gbal':'gbal'
+};
+Object.keys(singleGroups).forEach(function(gid){
+  var key = singleGroups[gid];
+  document.getElementById(gid).addEventListener('click', function(e){
+    var btn = e.target.closest('.tb');
+    if(!btn) return;
+    this.querySelectorAll('.tb').forEach(function(b){ b.classList.remove('on'); });
+    btn.classList.add('on');
+    S[key] = btn.dataset.val;
+  });
+});
+
+// ── Multi-select: Medium ───────────────────────────
+document.getElementById('tg-med').addEventListener('click', function(e){
+  var btn = e.target.closest('.tb');
+  if(!btn) return;
+  var v = btn.dataset.val;
+  var active = Object.keys(S.mediums).filter(function(k){ return S.mediums[k]; });
+  if(S.mediums[v] && active.length > 1){ S.mediums[v]=false; btn.classList.remove('on'); }
+  else if(!S.mediums[v]){ S.mediums[v]=true; btn.classList.add('on'); }
+});
+
+// ── Credit bank logic ──────────────────────────────
+function getSearchCost(filterCount){
+  if(filterCount <= 2) return 1;
+  if(filterCount <= 4) return 2;
+  return 3;
+}
+function totalCredits(){ return monthlyCreditsRemaining + earnedCredits; }
+function canSearch(cost){
+  cost = cost || 1;
+  return totalCredits() >= cost;
+}
+function spendSearch(cost){
+  cost = cost || 1;
+  // Spend from monthly first, then earned
+  var fromMonthly = Math.min(cost, monthlyCreditsRemaining);
+  monthlyCreditsRemaining -= fromMonthly;
+  cost -= fromMonthly;
+  earnedCredits = Math.max(0, earnedCredits - cost);
+  updateCreditBank();
+}
+function awardCredits(amount){ earnedCredits += amount; updateCreditBank(); }
+
+function updateUserTier(){
+  if(activeContributions >= 20) userTier = 'founding';
+  else if(activeContributions >= 5) userTier = 'reviewer';  // Lower threshold during beta
+  else userTier = 'member';
+}
+
+function updateCreditBank(){
+  document.getElementById('cbMonthly').textContent = monthlyCreditsRemaining + ' / ' + monthlyCredits;
+  document.getElementById('cbEarned').textContent = earnedCredits;
+  document.getElementById('cbContrib').textContent = activeContributions;
+  updateUserTier();
+  var tierEl = document.getElementById('cbTier');
+  tierEl.className = 'tier-pill ' + userTier;
+  var labels = { member:'Member', contributor:'Contributor', reviewer:'Reviewer', founding:'★ Founding' };
+  tierEl.textContent = labels[userTier];
+}
+updateCreditBank();
+
+// Backward-compat aliases
+function useSearch(){ spendSearch(1); }
+
+// ── Saved drawer ───────────────────────────────────
+function openSaved(){
+  document.getElementById('savedDrawer').classList.add('open');
+  renderSavedDrawer();
+}
+function closeSaved(){
+  document.getElementById('savedDrawer').classList.remove('open');
+}
+document.getElementById('savedPillBtn').addEventListener('click', openSaved);
+document.getElementById('savedOverlay').addEventListener('click', closeSaved);
+document.getElementById('drawerClose').addEventListener('click', closeSaved);
+
+function updateSavedCount(){
+  var c = saved.length;
+  document.getElementById('savedCountPill').textContent = c ? '('+c+')' : '';
+}
+
+function toggleSave(item, btnId){
+  var btn = document.getElementById(btnId);
+  var idx = saved.findIndex(function(s){ return s.id===item.id; });
+  if(idx>-1){
+    saved.splice(idx,1);
+    if(btn){ btn.textContent='⭐ Save'; btn.classList.remove('onsv'); }
+  } else {
+    saved.push(item);
+    if(btn){ btn.textContent='★ Saved'; btn.classList.add('onsv'); }
+  }
+  updateSavedCount();
+}
+window.toggleSave = toggleSave;
+
+function renderFolderTabs(){
+  var el = document.getElementById('folderTabs');
+  if(!el) return;
+  var html = folders.map(function(f){
+    var count = f === 'All' ? saved.length : saved.filter(function(s){ return savedFolderMap[s.id] === f; }).length;
+    return '<button class="folder-tab '+(folderActive===f?'active':'')+'" data-folder="'+esc(f)+'">'+esc(f)+(count?' <span style="opacity:0.6">('+count+')</span>':'')+'</button>';
+  }).join('');
+  html += '<button class="folder-add-btn" id="addFolderBtn">+ New folder</button>';
+  el.innerHTML = html;
+  el.querySelectorAll('.folder-tab').forEach(function(t){
+    t.addEventListener('click', function(){ folderActive = t.dataset.folder; renderFolderTabs(); renderSavedDrawer(); });
+  });
+  document.getElementById('addFolderBtn').addEventListener('click', function(){
+    var name = prompt('Name your new folder (e.g. Shakespeare auditions, Spring 2025):');
+    if(name && name.trim() && folders.indexOf(name.trim()) === -1){
+      folders.push(name.trim());
+      folderActive = name.trim();
+      renderFolderTabs();
+      renderSavedDrawer();
+    }
+  });
+}
+
+function renderSavedDrawer(){
+  renderFolderTabs();
+  var el = document.getElementById('drawerBody');
+  var visible = folderActive === 'All' ? saved : saved.filter(function(s){ return savedFolderMap[s.id] === folderActive; });
+  if(!visible.length){
+    el.innerHTML='<div class="drawer-empty"><div class="drawer-empty-icon">📌</div><div>No items in this folder yet.<br>Star a result and assign it here.</div></div>';
+    return;
+  }
+  var by={play:[],monologue:[],scene:[]};
+  visible.forEach(function(s){ if(by[s.type]) by[s.type].push(s); });
+  var html='';
+  ['play','monologue','scene'].forEach(function(t){
+    if(!by[t].length) return;
+    html+='<div class="saved-section-title">'+t.charAt(0).toUpperCase()+t.slice(1)+'s</div>';
+    by[t].forEach(function(s){
+      var folderOpts = folders.filter(function(f){ return f !== 'All'; }).map(function(f){
+        return '<option value="'+esc(f)+'"'+(savedFolderMap[s.id]===f?' selected':'')+'>'+esc(f)+'</option>';
+      }).join('');
+      html+='<div class="sv-item">'+
+        '<div style="flex:1;min-width:0">'+
+          '<div class="sv-title">'+esc(s.title)+'</div>'+
+          '<div class="sv-sub">'+esc(s.sub)+'</div>'+
+          '<div style="display:flex;gap:8px;margin-top:6px;align-items:center">'+
+            '<select class="folder-assign" data-sid="'+s.id+'" style="font-size:11px;height:26px;padding:0 8px;border-radius:4px;border:1px solid var(--border);background:var(--white);color:var(--mid)"><option value="">Unfiled</option>'+folderOpts+'</select>'+
+            '<button class="notes-toggle" data-sid="'+s.id+'">'+(savedNotes[s.id]?'📝 Edit note':'+ Add note')+'</button>'+
+          '</div>'+
+          '<textarea class="notes-area '+(savedNotes[s.id]?'open':'')+'" data-sid="'+s.id+'" placeholder="Personal notes (e.g. tried this for Roundabout audition, casting director liked it)…">'+esc(savedNotes[s.id]||'')+'</textarea>'+
+        '</div>'+
+        '<button class="unsvbtn" data-sid="'+s.id+'">✕</button></div>';
+    });
+  });
+  el.innerHTML=html;
+  el.querySelectorAll('.unsvbtn').forEach(function(b){
+    b.addEventListener('click',function(){
+      var id=b.dataset.sid;
+      saved=saved.filter(function(s){ return s.id!==id; });
+      delete savedFolderMap[id]; delete savedNotes[id];
+      updateSavedCount(); renderSavedDrawer();
+      var sb=document.getElementById('sv-'+id);
+      if(sb){ sb.textContent='⭐ Save'; sb.classList.remove('onsv'); }
+    });
+  });
+  el.querySelectorAll('.folder-assign').forEach(function(sel){
+    sel.addEventListener('change', function(){
+      if(sel.value) savedFolderMap[sel.dataset.sid] = sel.value;
+      else delete savedFolderMap[sel.dataset.sid];
+      renderFolderTabs();
+    });
+  });
+  el.querySelectorAll('.notes-toggle').forEach(function(b){
+    b.addEventListener('click', function(){
+      var id = b.dataset.sid;
+      var ta = el.querySelector('.notes-area[data-sid="'+id+'"]');
+      ta.classList.toggle('open');
+      if(ta.classList.contains('open')) ta.focus();
+    });
+  });
+  el.querySelectorAll('.notes-area').forEach(function(ta){
+    ta.addEventListener('input', function(){ savedNotes[ta.dataset.sid] = ta.value; });
+  });
+}
+
+// ── Chars (scene) ──────────────────────────────────
+document.getElementById('add-char').addEventListener('click', addChar);
+function addChar(){
+  charCt++;
+  chars.push({id:charCt,gender:'',age:'',race:''});
+  renderChars();
+}
+function renderChars(){
+  var el=document.getElementById('char-blocks');
+  if(!chars.length){ el.innerHTML=''; return; }
+  el.innerHTML=chars.map(function(c,i){
+    return '<div class="cb"><div class="cbh"><span class="cbl">Character '+(i+1)+'</span>'+
+      '<button class="rmv" data-cid="'+c.id+'">✕</button></div><div class="crow">'+
+      '<div class="cf"><label>Gender</label><select data-cid="'+c.id+'" data-f="gender">'+opts(['','Any','Woman / girl','Man / boy','Non-binary','Gender-neutral'])+'</select></div>'+
+      '<div class="cf"><label>Age range</label><select data-cid="'+c.id+'" data-f="age">'+opts(['','Any','Child (under 12)','Teen (13–17)','Young adult (18–25)','Adult (26–40)','Middle-aged (41–60)','Senior (60+)'])+'</select></div>'+
+      '<div class="cf"><label>Race / ethnicity</label><select data-cid="'+c.id+'" data-f="race">'+opts(['','Any','Black / African American','Latina/o/e','Asian / Asian American','Indigenous / Native American','White / European American','Middle Eastern','South Asian','Mixed / Multiracial'])+'</select></div>'+
+      '</div></div>';
+  }).join('');
+  el.querySelectorAll('.rmv').forEach(function(b){
+    b.addEventListener('click',function(){ chars=chars.filter(function(c){ return c.id!==parseInt(b.dataset.cid); }); renderChars(); });
+  });
+  el.querySelectorAll('select').forEach(function(s){
+    s.addEventListener('change',function(){ var c=chars.find(function(x){ return x.id===parseInt(s.dataset.cid); }); if(c) c[s.dataset.f]=s.value; });
+  });
+}
+addChar(); addChar();
+
+// ── Roles (play) ───────────────────────────────────
+document.getElementById('add-role').addEventListener('click', addRole);
+function addRole(){
+  roleCt++;
+  roles.push({id:roleCt,gender:'',age:'',race:''});
+  renderRoles();
+}
+function renderRoles(){
+  var el=document.getElementById('role-blocks');
+  if(!roles.length){ el.innerHTML=''; return; }
+  el.innerHTML=roles.map(function(r,i){
+    return '<div class="cb"><div class="cbh"><span class="cbl">Required role '+(i+1)+'</span>'+
+      '<button class="rmv" data-rid="'+r.id+'">✕</button></div><div class="crow">'+
+      '<div class="cf"><label>Gender</label><select data-rid="'+r.id+'" data-f="gender">'+opts(['','Any','Woman / girl','Man / boy','Non-binary','Gender-neutral'])+'</select></div>'+
+      '<div class="cf"><label>Age range</label><select data-rid="'+r.id+'" data-f="age">'+opts(['','Any','Child (under 12)','Teen (13–17)','Young adult (18–25)','Adult (26–40)','Middle-aged (41–60)','Senior (60+)'])+'</select></div>'+
+      '<div class="cf"><label>Race / ethnicity</label><select data-rid="'+r.id+'" data-f="race">'+opts(['','Any','Black / African American','Latina/o/e','Asian / Asian American','Indigenous / Native American','White / European American','Middle Eastern','South Asian','Mixed / Multiracial'])+'</select></div>'+
+      '</div></div>';
+  }).join('');
+  el.querySelectorAll('.rmv').forEach(function(b){
+    b.addEventListener('click',function(){ roles=roles.filter(function(r){ return r.id!==parseInt(b.dataset.rid); }); renderRoles(); });
+  });
+  el.querySelectorAll('select').forEach(function(s){
+    s.addEventListener('change',function(){ var r=roles.find(function(x){ return x.id===parseInt(s.dataset.rid); }); if(r) r[s.dataset.f]=s.value; });
+  });
+}
+
+// ── Helpers ────────────────────────────────────────
+function opts(arr){ return arr.map(function(v){ return '<option value="'+v+'">'+v+'</option>'; }).join(''); }
+function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;'); }
+function abg(r){ if(!r) return ''; var cls=r.replace(/[^a-zA-Z0-9]/g,''); return '<span class="abg abg-'+cls+'">'+esc(r)+'</span>'; }
+function verBadge(src){
+  if(!src) return '';
+  if(src==='library_verified') return '<span class="ver-badge ver-community">✓ Verified</span>';
+  if(src==='library_unverified') return '<span class="ver-badge ver-unverified">⏳ Unverified</span>';
+  if(src==='ai') return '<span class="ver-badge ver-ai">✦ AI Suggestion</span>';
+  return '';
+}
+function charSum(){ if(!chars.length) return 'any number of characters'; return chars.map(function(c,i){ var p=[]; if(c.gender)p.push(c.gender); if(c.age)p.push(c.age); if(c.race)p.push(c.race); return 'Character '+(i+1)+': '+(p.length?p.join(', '):'any demographics'); }).join('; '); }
+function roleSum(){ if(!roles.length) return 'No specific required roles'; return roles.map(function(r,i){ var p=[]; if(r.gender)p.push(r.gender); if(r.age)p.push(r.age); if(r.race)p.push(r.race); return 'Role '+(i+1)+': '+(p.length?p.join(', '):'any demographics'); }).join('; '); }
+
+function toggleDet(id,btnId,ol,cl){
+  var el=document.getElementById(id), btn=document.getElementById(btnId);
+  var open=el.classList.toggle('open');
+  btn.innerHTML=(open?(cl||'▲ Hide details'):(ol||'▼ More details'));
+}
+window.toggleDet = toggleDet;
+
+// ── Claude API ─────────────────────────────────────
+async function callClaude(prompt, btnId, msg, resId, renderer, label, cost){
+  cost = cost || 1;
+  if(!canSearch(cost)){
+    document.getElementById(resId).innerHTML='<div class="empty"><div class="empty-icon">🔒</div><p><strong>Out of credits.</strong> This search costs '+cost+' credit'+(cost>1?'s':'')+'. You have '+totalCredits()+'.<br><br>Upload a script to earn more credits, or wait until next month\'s reset.</p></div>';
+    return;
+  }
+  var btn=document.getElementById(btnId);
+  btn.disabled=true; btn.textContent='Searching… ('+cost+' credit'+(cost>1?'s':'')+')';
+  document.getElementById(resId).innerHTML='<div class="loading"><span class="spin"></span>'+msg+'</div>';
+  spendSearch(cost);
+  try {
+    var res=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({model:'claude-sonnet-4-20250514',max_tokens:1000,
+        messages:[{role:'user',content:prompt}]})});
+    var d=await res.json();
+    var txt=d.content.map(function(x){ return x.text||''; }).join('');
+    renderer(JSON.parse(txt.replace(/```json|```/g,'').trim()));
+  } catch(e){
+    document.getElementById(resId).innerHTML='<div class="empty"><div class="empty-icon">⚠️</div><p>Something went wrong. Please try again.</p></div>';
+  }
+  btn.disabled=false; btn.textContent=label;
+}
+
+// ── Monologue search ───────────────────────────────
+document.getElementById('m-go').addEventListener('click', function(){
+  var g=document.getElementById('m-gen').value, a=document.getElementById('m-age').value;
+  var rc=document.getElementById('m-race').value, l=document.getElementById('m-len').value;
+  var k=document.getElementById('m-kw').value;
+  // Count active filters for credit cost
+  var filterCount = [g,a,rc,l,k].filter(function(v){return v;}).length + 2; // +2 for tone & era (always set)
+  var cost = getSearchCost(filterCount);
+  trackEvent('monologue_search', {tone:S.tone, era:S.era, gender:g, age:a});
+  // Try cache first
+  var cacheKey = 'mono::'+S.tone+'::'+S.era+'::'+g+'::'+a+'::'+rc+'::'+l+'::'+k;
+  if(searchCache[cacheKey]){
+    var btn=document.getElementById('m-go');
+    btn.disabled=true; btn.textContent='Loading from cache…';
+    document.getElementById('m-res').innerHTML='<div class="loading"><span class="spin"></span>Loading cached results (no credits used)…</div>';
+    setTimeout(function(){ renderMonos(searchCache[cacheKey]); btn.disabled=false; btn.textContent='Find Monologues'; }, 300);
+    return;
+  }
+  var prompt='You are an expert theater researcher. Return ONLY a JSON array (no markdown, no preamble) of 4-6 monologues from REAL published plays.\n'+
+    'Criteria: Tone:'+S.tone+', Era:'+S.era+', Gender:'+(g||'Any')+', Age:'+(a||'Any')+', Race:'+(rc||'Any')+', Length:'+(l||'Any')+', Keywords:'+(k||'None')+'.\n'+
+    'Each object: {"playTitle":"","playwright":"","yearPublished":"","character":"","characterDescription":"","monologueSynopsis":"","toneLabel":"","eraLabel":"","estimatedLength":"","characterAge":"","characterGender":"","playSynopsis":"","recentProductions":"","buyLink":"","publisher":"","contentRating":"G or PG or PG-13 or R","completenessScore":0.85}';
+  callClaude(prompt,'m-go','Searching for monologues from published plays…','m-res',function(res){
+    searchCache[cacheKey] = res;
+    renderMonos(res);
+  },'Find Monologues',cost);
+});
+
+function renderMonos(results){
+  if(!results.length){ document.getElementById('m-res').innerHTML='<div class="empty"><div class="empty-icon">🔍</div><p>No monologues found. Try adjusting your filters.</p></div>'; return; }
+  var html='<div class="rh"><div class="rc">'+results.length+' monologues found</div><div class="rc" style="font-size:11px;">All from real, published plays · '+verBadge('ai')+'</div></div>';
+  results.forEach(function(r,i){
+    var uid='m'+i+'-'+Date.now();
+    html+='<div class="card">'+
+      '<div class="ctop"><div>'+
+      '<div class="ctitle">'+esc(r.playTitle)+' '+abg(r.contentRating)+'</div>'+
+      '<div class="csub">'+esc(r.playwright)+' · '+esc(r.yearPublished)+'</div></div>'+
+      '<div class="bgs"><span class="bg bg-blue">'+esc(r.toneLabel)+'</span><span class="bg bg-teal">'+esc(r.eraLabel)+'</span><span class="bg bg-amber">'+esc(r.estimatedLength)+'</span></div></div>'+
+      '<div class="igrid">'+
+      '<div class="iitem"><label>Character</label><span>'+esc(r.character)+'</span></div>'+
+      '<div class="iitem"><label>Age</label><span>'+esc(r.characterAge)+'</span></div>'+
+      '<div class="iitem"><label>Gender</label><span>'+esc(r.characterGender)+'</span></div></div>'+
+      '<div class="syn"><strong>Character:</strong> '+esc(r.characterDescription)+'</div>'+
+      '<div class="syn"><strong>Monologue:</strong> '+esc(r.monologueSynopsis)+'</div>'+
+      '<button class="xbtn" id="xb-'+uid+'" onclick="toggleDet(\'xd-'+uid+'\',\'xb-'+uid+'\',\'▼ More about this play\',\'▲ Hide details\')">▼ More about this play</button>'+
+      '<div class="det" id="xd-'+uid+'">'+
+      '<p><strong>Play synopsis:</strong> '+esc(r.playSynopsis)+'</p>'+
+      '<p><strong>Notable productions:</strong> '+esc(r.recentProductions)+'</p>'+
+      '<p><strong>Publisher:</strong> '+esc(r.publisher)+'</p></div>'+
+      '<div class="cacts">'+
+      '<a href="'+esc(r.buyLink)+'" target="_blank" rel="noopener"><button class="pbtn">Buy / Download Script</button></a>'+
+      '<button class="obtn" onclick="sendPrompt(\'Give me detailed audition tips for performing the '+esc(r.character)+' monologue from '+esc(r.playTitle)+' by '+esc(r.playwright)+'.\')">Performance tips ↗</button>'+
+      '<button class="obtn" onclick="sendPrompt(\'Find me 3 more monologues similar to the one for '+esc(r.character)+' in '+esc(r.playTitle)+'. Same tone and era.\')">Find similar ↗</button>'+
+      '<button class="obtn" onclick="window.openShareModal({id:\''+uid+'\',title:\''+esc(r.character)+' in '+esc(r.playTitle)+'\'})" title="Share">↗</button>'+
+      '<button class="correct-btn" onclick="window.openCorrectModal({id:\''+uid+'\',title:\''+esc(r.character)+' in '+esc(r.playTitle)+'\'})" title="Suggest a correction">✎ Correct</button>'+
+      '<button class="svbtn" id="sv-'+uid+'" onclick="toggleSave({id:\''+uid+'\',type:\'monologue\',title:\''+esc(r.character)+' — '+esc(r.playTitle)+'\',sub:\''+esc(r.playwright)+' · '+esc(r.estimatedLength)+'\'},\'sv-'+uid+'\')">⭐ Save</button>'+
+      '</div></div>';
+  });
+  document.getElementById('m-res').innerHTML=html;
+  // Default all to unsaved state
+  results.forEach(function(r,i){
+    var uid='m'+i; // approximate — buttons handle their own state
+  });
+}
+
+// ── Scene search ───────────────────────────────────
+document.getElementById('s-go').addEventListener('click', function(){
+  var meds=Object.keys(S.mediums).filter(function(k){ return S.mediums[k]; }).join(', ');
+  var ctx=document.getElementById('s-ctx').value, kw=document.getElementById('s-kw').value;
+  var filterCount = 4 + (ctx?1:0) + (kw?1:0) + (chars.length>2?1:0);
+  var cost = getSearchCost(filterCount);
+  var cacheKey = 'scene::'+meds+'::'+S.sTone+'::'+S.sEra+'::'+S.sLen+'::'+chars.length+'::'+ctx+'::'+kw;
+  if(searchCache[cacheKey]){
+    var btn=document.getElementById('s-go');
+    btn.disabled=true; btn.textContent='Loading from cache…';
+    document.getElementById('s-res').innerHTML='<div class="loading"><span class="spin"></span>Loading cached results (no credits used)…</div>';
+    setTimeout(function(){ renderScenes(searchCache[cacheKey]); btn.disabled=false; btn.textContent='Find Scenes'; }, 300);
+    return;
+  }
+  trackEvent('scene_search', {mediums:meds, tone:S.sTone, characters:chars.length});
+  var prompt='You are an expert theater, film, and TV researcher. Return ONLY a JSON array (no markdown, no preamble) of 4-6 scenes from REAL published plays or produced film/TV works.\n'+
+    'Criteria: Medium(s):'+meds+', Tone:'+S.sTone+', Era:'+S.sEra+', Length:'+S.sLen+', Num characters:'+(chars.length||2)+', Characters:'+charSum()+', Context:'+(ctx||'Any')+', Keywords:'+(kw||'None')+'.\n'+
+    'Each: {"title":"","writer":"","yearPublished":"","medium":"Theater or Film or TV","toneLabel":"","eraLabel":"","estimatedLength":"","characterCount":"","characters":[{"name":"","age":"","gender":"","race":"","description":""}],"sceneSynopsis":"","sceneDynamics":"","whyItWorks":"","workSynopsis":"","recentProductions":"","buyLink":"","publisher":"","contentRating":"G or PG or PG-13 or R","completenessScore":0.85}';
+  callClaude(prompt,'s-go','Searching for scenes from published and produced works…','s-res',function(res){
+    searchCache[cacheKey] = res;
+    renderScenes(res);
+  },'Find Scenes',cost);
+});
+
+function renderScenes(results){
+  if(!results.length){ document.getElementById('s-res').innerHTML='<div class="empty"><div class="empty-icon">🔍</div><p>No scenes found. Try adjusting your filters.</p></div>'; return; }
+  var html='<div class="rh"><div class="rc">'+results.length+' scenes found</div></div>';
+  results.forEach(function(r,i){
+    var uid='s'+i+'-'+Date.now();
+    var m=r.medium||'';
+    var mb=m==='Film'?'bg-coral':m==='TV'?'bg-purple':'bg-teal';
+    var pills=(r.characters||[]).map(function(c){ return '<span class="pill">'+esc(c.name)+(c.age?' · '+esc(c.age):'')+(c.gender?' · '+esc(c.gender):'')+'</span>'; }).join('');
+    html+='<div class="card">'+
+      '<div class="ctop"><div>'+
+      '<div class="ctitle">'+esc(r.title)+' '+abg(r.contentRating)+'</div>'+
+      '<div class="csub">'+esc(r.writer)+' · '+esc(r.yearPublished)+'</div></div>'+
+      '<div class="bgs"><span class="bg '+mb+'">'+esc(r.medium)+'</span><span class="bg bg-blue">'+esc(r.toneLabel)+'</span><span class="bg bg-amber">'+esc(r.estimatedLength)+'</span><span class="bg bg-gray">'+esc(r.characterCount)+' characters</span></div></div>'+
+      '<div style="margin:8px 0">'+pills+'</div>'+
+      '<div class="igrid">'+(r.characters||[]).map(function(c){ return '<div class="iitem"><label>'+esc(c.name)+'</label><span>'+esc([c.age,c.gender,c.race].filter(Boolean).join(', ')||'—')+'</span></div>'; }).join('')+'</div>'+
+      '<div class="syn"><strong>Scene:</strong> '+esc(r.sceneSynopsis)+'</div>'+
+      '<div class="syn"><strong>Dynamics:</strong> '+esc(r.sceneDynamics)+'</div>'+
+      '<div class="syn"><strong>Why it works:</strong> '+esc(r.whyItWorks)+'</div>'+
+      '<button class="xbtn" id="xb-'+uid+'" onclick="toggleDet(\'xd-'+uid+'\',\'xb-'+uid+'\',\'▼ More about this work\',\'▲ Hide details\')">▼ More about this work</button>'+
+      '<div class="det" id="xd-'+uid+'">'+
+      '<p><strong>Synopsis:</strong> '+esc(r.workSynopsis)+'</p>'+
+      '<p><strong>Recent productions:</strong> '+esc(r.recentProductions)+'</p>'+
+      '<p><strong>Publisher / source:</strong> '+esc(r.publisher)+'</p></div>'+
+      '<div class="cacts">'+
+      '<a href="'+esc(r.buyLink)+'" target="_blank" rel="noopener"><button class="pbtn">Buy / Find Script</button></a>'+
+      '<button class="obtn" onclick="sendPrompt(\'Give me detailed coaching notes for the scene from '+esc(r.title)+' by '+esc(r.writer)+'.\')">Coaching notes ↗</button>'+
+      '<button class="obtn" onclick="sendPrompt(\'Find me 3 more scenes similar to the one in '+esc(r.title)+' — same tone and character dynamic.\')">Find similar ↗</button>'+
+      '<button class="obtn" onclick="window.openShareModal({id:\''+uid+'\',title:\'Scene from '+esc(r.title)+'\'})" title="Share">↗</button>'+
+      '<button class="correct-btn" onclick="window.openCorrectModal({id:\''+uid+'\',title:\'Scene from '+esc(r.title)+'\'})" title="Suggest a correction">✎ Correct</button>'+
+      '<button class="svbtn" id="sv-'+uid+'" onclick="toggleSave({id:\''+uid+'\',type:\'scene\',title:\'Scene from '+esc(r.title)+'\',sub:\''+esc(r.writer)+' · '+esc(r.medium)+' · '+esc(r.estimatedLength)+'\'},\'sv-'+uid+'\')">⭐ Save</button>'+
+      '</div></div>';
+  });
+  document.getElementById('s-res').innerHTML=html;
+}
+
+// ── Play search ────────────────────────────────────
+document.getElementById('p-go').addEventListener('click', function(){
+  var sch=document.getElementById('p-sch').value, yv=document.getElementById('p-yv').value;
+  var rat=document.getElementById('p-rat').value, rec=document.getElementById('p-rec').value;
+  var pw=document.getElementById('p-pw').value, comp=document.getElementById('p-comp').value;
+  var kw=document.getElementById('p-kw').value;
+  var filterCount = 5 + [sch,yv,rat,rec,pw,comp,kw].filter(function(v){return v;}).length + (roles.length>0?1:0);
+  var cost = getSearchCost(filterCount);
+  var cacheKey = 'play::'+S.wType+'::'+S.pTone+'::'+S.pEra+'::'+S.cast+'::'+S.gbal+'::'+sch+'::'+yv+'::'+rat+'::'+rec+'::'+pw+'::'+comp+'::'+kw+'::'+roles.length;
+  if(searchCache[cacheKey]){
+    var btn=document.getElementById('p-go');
+    btn.disabled=true; btn.textContent='Loading from cache…';
+    document.getElementById('p-res').innerHTML='<div class="loading"><span class="spin"></span>Loading cached results (no credits used)…</div>';
+    setTimeout(function(){ renderPlays(searchCache[cacheKey]); btn.disabled=false; btn.textContent='Find Plays'; }, 300);
+    return;
+  }
+  trackEvent('play_search', {wType:S.wType, tone:S.pTone, cast:S.cast});
+  var prompt='You are an expert theater researcher and literary manager. Return ONLY a JSON array (no markdown, no preamble) of 5-7 REAL, published, producible works.\n'+
+    'Criteria: Work type:'+S.wType+', Tone:'+S.pTone+', Era:'+S.pEra+', Cast size:'+S.cast+', Gender balance:'+S.gbal+', Required roles:'+roleSum()+', School license:'+(sch||'Not required')+', Youth version:'+(yv||'Not required')+', Age rating:'+(rat||'Any')+', Broadway recency:'+(rec||'Any')+', Playwright:'+(pw||'Any')+', Composer:'+(comp||'Any')+', Keywords:'+(kw||'None')+'.\n'+
+    'Each: {"title":"","playwright":"","composer":"(or null)","yearWritten":"","workType":"","genre":"","eraLabel":"","castSize":"","totalActors":"","genderBreakdown":"","synopsis":"","notableRoles":["name: description"],"themes":["tag"],"runningTime":"","lastBroadwayProduction":"","lastOffBroadwayProduction":"","notableProductions":"","schoolLicenseAvailable":true,"schoolVersionAvailable":true,"schoolNotes":"","contentRating":"G or PG or PG-13 or R","contentWarnings":"","publisher":"","licensingHouse":"","buyLink":""}';
+  callClaude(prompt,'p-go','Searching the theatrical canon…','p-res',function(res){
+    searchCache[cacheKey] = res;
+    renderPlays(res);
+  },'Find Plays',cost);
+});
+
+function renderPlays(results){
+  if(!results.length){ document.getElementById('p-res').innerHTML='<div class="empty"><div class="empty-icon">🔍</div><p>No plays found. Try broadening your search.</p></div>'; return; }
+  var html='<div class="rh"><div class="rc">'+results.length+' plays found</div></div>';
+  results.forEach(function(r,i){
+    var uid='p'+i+'-'+Date.now();
+    var wb=r.workType==='Musical'?'bg-purple':r.workType==='Opera'?'bg-coral':'bg-blue';
+    var themes=(r.themes||[]).map(function(t){ return '<span class="rtag">'+esc(t)+'</span>'; }).join('');
+    var notableRoles=(r.notableRoles||[]).map(function(n){ return '<span class="rtag">'+esc(n)+'</span>'; }).join('');
+    var schoolBg=r.schoolLicenseAvailable?'<span class="bg bg-green">🏫 School license ✓</span>':'<span class="bg bg-gray">No school license</span>';
+    var youthBg=r.schoolVersionAvailable?'<span class="bg bg-teal">Youth version ✓</span>':'';
+    html+='<div class="card">'+
+      '<div class="ctop"><div>'+
+      '<div class="ctitle">'+esc(r.title)+' '+abg(r.contentRating)+'</div>'+
+      '<div class="csub">'+esc(r.playwright)+(r.composer?' · Music: '+esc(r.composer):'')+' · '+esc(r.yearWritten)+'</div></div>'+
+      '<div class="bgs"><span class="bg '+wb+'">'+esc(r.workType)+'</span><span class="bg bg-amber">'+esc(r.genre)+'</span><span class="bg bg-gray">'+esc(r.eraLabel)+'</span></div></div>'+
+      '<div class="igrid">'+
+      '<div class="iitem"><label>Cast</label><span>'+esc(r.castSize||r.totalActors+' actors')+'</span></div>'+
+      '<div class="iitem"><label>Gender mix</label><span>'+esc(r.genderBreakdown||'—')+'</span></div>'+
+      '<div class="iitem"><label>Running time</label><span>'+esc(r.runningTime||'—')+'</span></div>'+
+      '<div class="iitem"><label>Licensing</label><span>'+esc(r.licensingHouse||r.publisher||'—')+'</span></div></div>'+
+      '<div class="syn">'+esc(r.synopsis)+'</div>'+
+      (notableRoles?'<div style="margin:10px 0"><div class="slabel" style="font-size:10px;margin-bottom:6px;">Notable roles</div>'+notableRoles+'</div>':'')+
+      (themes?'<div style="margin:8px 0"><div class="slabel" style="font-size:10px;margin-bottom:6px;">Themes</div>'+themes+'</div>':'')+
+      '<div style="display:flex;gap:6px;flex-wrap:wrap;margin:10px 0">'+schoolBg+youthBg+'</div>'+
+      (r.contentWarnings?'<div class="syn" style="font-size:12px"><strong>Content:</strong> '+esc(r.contentWarnings)+'</div>':'')+
+      '<button class="xbtn" id="xb-'+uid+'" onclick="toggleDet(\'xd-'+uid+'\',\'xb-'+uid+'\',\'▼ Production history & details\',\'▲ Hide details\')">▼ Production history &amp; details</button>'+
+      '<div class="det" id="xd-'+uid+'">'+
+      '<p><strong>Last Broadway:</strong> '+esc(r.lastBroadwayProduction)+'</p>'+
+      '<p><strong>Last Off-Broadway:</strong> '+esc(r.lastOffBroadwayProduction)+'</p>'+
+      '<p><strong>Notable productions:</strong> '+esc(r.notableProductions)+'</p>'+
+      (r.schoolNotes?'<p><strong>School / youth notes:</strong> '+esc(r.schoolNotes)+'</p>':'')+
+      '<p><strong>Publisher:</strong> '+esc(r.publisher)+'</p></div>'+
+      '<div class="cacts">'+
+      '<a href="'+esc(r.buyLink)+'" target="_blank" rel="noopener"><button class="pbtn">License / Buy Script</button></a>'+
+      '<button class="obtn" onclick="sendPrompt(\'What should a director or producer know about mounting a production of '+esc(r.title)+' by '+esc(r.playwright)+'?\')">Director notes ↗</button>'+
+      '<button class="obtn" onclick="sendPrompt(\'Find me 3 plays similar to '+esc(r.title)+' in tone, cast size, and themes.\')">Find similar ↗</button>'+
+      '<button class="obtn" onclick="sendPrompt(\'What are the best audition monologues and scenes from '+esc(r.title)+' by '+esc(r.playwright)+'?\')">Audition material ↗</button>'+
+      '<button class="obtn" onclick="window.openShareModal({id:\''+uid+'\',title:\''+esc(r.title)+'\'})" title="Share">↗</button>'+
+      '<button class="correct-btn" onclick="window.openCorrectModal({id:\''+uid+'\',title:\''+esc(r.title)+'\'})" title="Suggest a correction">✎ Correct</button>'+
+      '<button class="svbtn" id="sv-'+uid+'" onclick="toggleSave({id:\''+uid+'\',type:\'play\',title:\''+esc(r.title)+'\',sub:\''+esc(r.playwright)+(r.composer?' · Music: '+esc(r.composer):'')+' · '+esc(r.workType)+'\'},\'sv-'+uid+'\')">⭐ Save</button>'+
+      '</div></div>';
+  });
+  document.getElementById('p-res').innerHTML=html;
+}
+
+// ── PDF upload ─────────────────────────────────────
+document.getElementById('dropzone').addEventListener('click',function(){ document.getElementById('pdf-in').click(); });
+document.getElementById('pdf-in').addEventListener('change',function(){ if(this.files[0]) handlePDF(this.files[0]); });
+var dz=document.getElementById('dropzone');
+dz.addEventListener('dragover',function(e){ e.preventDefault(); dz.classList.add('drag'); });
+dz.addEventListener('dragleave',function(){ dz.classList.remove('drag'); });
+dz.addEventListener('drop',function(e){
+  e.preventDefault(); dz.classList.remove('drag');
+  var f=e.dataTransfer.files[0];
+  if(f&&f.type==='application/pdf') handlePDF(f);
+});
+
+// Show/hide custom edition name and translator fields based on dropdown
+window._editionChange = function(){
+  var v = document.getElementById('up-edition-type').value;
+  var customRow = document.getElementById('custom-edition-row');
+  var translatorRow = document.getElementById('up-translator-row');
+  if(customRow) customRow.style.display = isCustomEdition(v) ? '' : 'none';
+  if(translatorRow) translatorRow.style.display = (v === 'trans_other') ? '' : 'none';
+};
+
+async function handlePDF(file){
+  document.getElementById('drop-label').textContent=file.name;
+  document.getElementById('pdf-res').innerHTML='<div class="loading"><span class="spin"></span>Preparing your script — running identity check, anthology detection, and verification fingerprint…</div>';
+  var b64=await new Promise(function(res,rej){
+    var r=new FileReader();
+    r.onload=function(){ res(r.result.split(',')[1]); };
+    r.onerror=function(){ rej(new Error('fail')); };
+    r.readAsDataURL(file);
+  });
+  var editionType    = document.getElementById('up-edition-type').value;
+  var editionYear    = document.getElementById('up-edition-year').value;
+  var editionNotes   = document.getElementById('up-edition-notes').value;
+  var customName     = document.getElementById('up-custom-edition-name')?.value || '';
+  var translator     = document.getElementById('up-translator')?.value || '';
+
+  var idPrompt='You are a theater, film, and TV research expert. I am sending you an uploaded script PDF.\n\n'+
+    'CRITICAL FIRST CHECK: Determine whether this PDF contains a SINGLE play/screenplay or MULTIPLE works (an anthology, collected works, or season of TV episodes). Anthologies have multiple title pages, table of contents, and recurring author bios.\n\n'+
+    'Then perform: (1) Identity resolution. (2) Verification fingerprint extraction (character names found, opening line snippet, structural features). (3) Anthology split if applicable. (4) Extract all monologues (1+ min) and scenes (2–15 min, 2–4 chars) suitable for audition or classroom use.\n\n'+
+    (editionType?'The uploader has indicated this is a '+editionType+' edition'+(editionYear?' from '+editionYear:'')+(editionNotes?', with notes: '+editionNotes:'')+(customName?', custom name: '+customName:'')+(translator?', translator/adapter: '+translator:'')+'.\n':'')+
+    'Return ONLY a JSON object (no markdown):\n'+
+    '{"is_anthology":false,"contained_works":[{"canonical_title":"","canonical_playwright":"","page_range_start":0,"page_range_end":0}],"identity":{"canonical_title":"","canonical_playwright":"","year_published":"","publisher":"","licensing_house":"","confidence":"high|medium|low|unrecognized","reasoning":"","detected_edition":"","approx_word_count":0,"approx_scene_count":0,"approx_character_count":0,"ocr_confidence":0.9,"structural_notes":"","completeness_score":0.85},"verification_fingerprint":{"character_names":[],"opening_line_snippet":"","known_cast_match":true,"verification_notes":""},"monologues":[{"character":"","characterDescription":"","monologueSynopsis":"","toneLabel":"","estimatedLength":"","characterAge":"","characterGender":"","pageReference":"","auditionNotes":""}],"scenes":[{"title":"","characters":[{"name":"","age":"","gender":""}],"sceneSynopsis":"","toneLabel":"","estimatedLength":"","characterCount":"","dynamics":"","pageReference":"","teachingNotes":""}]}';
+  try {
+    trackEvent('upload_started', { has_edition: !!editionType, custom: isCustomEdition(editionType) });
+    var res=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({model:'claude-sonnet-4-20250514',max_tokens:2000,
+        messages:[{role:'user',content:[
+          {type:'document',source:{type:'base64',media_type:'application/pdf',data:b64}},
+          {type:'text',text:idPrompt}
+        ]}]})});
+    var d=await res.json();
+    var txt=d.content.map(function(x){ return x.text||''; }).join('');
+    var parsed=JSON.parse(txt.replace(/```json|```/g,'').trim());
+    
+    // Anthology fork
+    if(parsed.is_anthology && parsed.contained_works && parsed.contained_works.length > 1){
+      renderAnthology(parsed, file.name, editionType, editionYear, editionNotes, customName, translator);
+      return;
+    }
+    
+    var id=parsed.identity||{};
+    var dbEntry=null, qcResult=null, fingerprintResult=null;
+    
+    // Cross-reference: Verify the identification matches the verification fingerprint
+    fingerprintResult = verifyFingerprint(parsed);
+    
+    if(id.canonical_title && id.confidence!=='unrecognized' && fingerprintResult.passed){
+      // Custom editions skip the database matching entirely (private only)
+      if(isCustomEdition(editionType)){
+        // No DB check, no quality comparison — just personal library entry
+        dbEntry = null;
+      } else {
+        dbEntry=findInDatabase(id.canonical_title, id.canonical_playwright);
+        if(dbEntry && dbEntry.qualityChecks < 5){
+          qcResult=runQualityCheck(parsed, dbEntry, editionType||null);
+        }
+      }
+    }
+    renderPDF(parsed, file.name, dbEntry, qcResult, editionType, editionYear, editionNotes, customName, translator, fingerprintResult);
+  } catch(e){
+    console.error(e);
+    document.getElementById('pdf-res').innerHTML='<div class="empty"><div class="empty-icon">⚠️</div><p>Could not parse this script. Make sure the PDF contains readable text, or try a different file.</p></div>';
+  }
+}
+
+// ── ANTHOLOGY HANDLER ─────────────────────────────
+function renderAnthology(parsed, filename, editionType, editionYear, editionNotes, customName, translator){
+  var works = parsed.contained_works || [];
+  var html = '<div class="anthology-banner">'+
+    '<h3>📚 Anthology detected</h3>'+
+    '<div>This file contains <strong>'+works.length+' separate works</strong>. Each will be added to your personal library individually, and each will be quality-compared against its own canonical entry separately.</div>'+
+    '<div class="anthology-list">';
+  works.forEach(function(w){
+    html += '<div class="anthology-item">'+
+      '<span class="anthology-item-title">'+esc(w.canonical_title)+' <span style="opacity:0.6;font-weight:400">— '+esc(w.canonical_playwright)+'</span></span>'+
+      '<span class="anthology-item-pages">pp. '+w.page_range_start+'–'+w.page_range_end+'</span>'+
+      '</div>';
+  });
+  html += '</div><div style="margin-top:12px;font-size:12px;opacity:0.85">'+
+    '<strong>What happens next:</strong> Each contained work is processed independently. Anthologies never replace canonical entries because the comparison is "individual play vs. individual play," not "anthology vs. play."</div>'+
+    '</div>';
+  html += '<div class="loading"><span class="spin"></span>Processing each work individually… (this would take ~'+works.length*3+'s in production)</div>';
+  document.getElementById('pdf-res').innerHTML = html;
+  trackEvent('anthology_detected', { works_count: works.length });
+}
+
+// ── VERIFICATION FINGERPRINT ──────────────────────
+// Cross-references the identification claim against extracted character names
+function verifyFingerprint(parsed){
+  var fp = parsed.verification_fingerprint || {};
+  var id = parsed.identity || {};
+  if(!fp.character_names || fp.character_names.length === 0){
+    return { passed: true, status: 'incomplete', message: 'Verification fingerprint not returned — proceeding with caution.', characters: [] };
+  }
+  // If Claude already explicitly said the cast matches, trust it
+  if(fp.known_cast_match === true){
+    return { passed: true, status: 'verified', message: 'Character names match the known cast for this work.', characters: fp.character_names };
+  }
+  if(fp.known_cast_match === false){
+    return { passed: false, status: 'mismatch', message: 'WARNING: The claimed work is "'+id.canonical_title+'" but the character names found do not match the known cast. This may be a misidentification — flagged for review.', characters: fp.character_names };
+  }
+  return { passed: true, status: 'unknown', message: 'Character cast verification status unknown.', characters: fp.character_names };
+}
+
+function runQualityCheck(parsed, dbEntry, uploadEditionType){
+  var id=parsed.identity||{}, mono=parsed.monologues||[], sc=parsed.scenes||[];
+
+  // Signals from new upload
+  var newWordCount   = id.approx_word_count  || (mono.length*400 + sc.length*800);
+  var newSceneCount  = sc.length;
+  var newMonoCount   = mono.length;
+  var newOcrConf     = id.ocr_confidence || 0.85;
+
+  // Signals from existing DB entry
+  var dbWordCount    = dbEntry.wordCount;
+  var dbSceneCount   = dbEntry.sceneCount;
+  var dbEngagement   = dbEntry.engagementCount;
+  var dbQcCount      = dbEntry.qualityChecks;
+  var dbConf         = dbEntry.confidence;
+
+  // Detect different edition: user chose an edition type not already in the DB
+  var isDifferentEdition = !!(uploadEditionType &&
+    dbEntry.editions.length > 0 &&
+    !dbEntry.editions.includes(uploadEditionType));
+
+  var wordDelta  = dbWordCount  > 0 ? (newWordCount  - dbWordCount)  / dbWordCount  : 0;
+  var sceneDelta = dbSceneCount > 0 ? (newSceneCount - dbSceneCount) / dbSceneCount : 0;
+
+  var score    = 0;
+  var evidence = [];
+
+  // Word count
+  if(wordDelta > 0.15){
+    score += 2;
+    evidence.push({label:'Word count', new_val:newWordCount.toLocaleString(), db_val:dbWordCount.toLocaleString(), verdict:'better'});
+  } else if(wordDelta < -0.15){
+    score -= 2;
+    evidence.push({label:'Word count', new_val:newWordCount.toLocaleString(), db_val:dbWordCount.toLocaleString(), verdict:'worse'});
+  } else {
+    evidence.push({label:'Word count', new_val:newWordCount.toLocaleString(), db_val:dbWordCount.toLocaleString(), verdict:'same'});
+  }
+
+  // OCR confidence
+  if(newOcrConf > 0.88)       score += 1;
+  else if(newOcrConf < 0.70)  score -= 2;
+  evidence.push({label:'OCR confidence',
+    new_val: Math.round(newOcrConf*100)+'%',
+    db_val:  Math.round(dbConf*100)+'%',
+    verdict: newOcrConf > dbConf+0.05 ? 'better' : newOcrConf < dbConf-0.05 ? 'worse' : 'same'
+  });
+
+  // Scene count (skip if different edition — differences are expected)
+  if(Math.abs(sceneDelta) < 0.15 || isDifferentEdition){
+    evidence.push({label:'Scene count', new_val:newSceneCount, db_val:dbSceneCount, verdict:'same'});
+  } else if(sceneDelta > 0.15){
+    score += 1;
+    evidence.push({label:'Scene count', new_val:newSceneCount, db_val:dbSceneCount, verdict:'better'});
+  } else {
+    score -= 1;
+    evidence.push({label:'Scene count', new_val:newSceneCount, db_val:dbSceneCount, verdict:'worse'});
+  }
+
+  evidence.push({label:'Monologues found', new_val:newMonoCount, db_val:'—', verdict:'same'});
+
+  // Determine outcome and messaging
+  var outcome, action, bannerClass, bannerIcon, bannerMsg;
+
+  if(isDifferentEdition){
+    outcome     = 'edition_variance';
+    action      = 'store_as_separate_edition';
+    bannerClass = 'qc-banner ambiguous';
+    bannerIcon  = '📖';
+    bannerMsg   = 'This appears to be a <strong>different edition</strong> ('
+      + esc(EDITION_LABELS[uploadEditionType]||uploadEditionType)
+      + ') from the '
+      + esc(dbEntry.editions.map(function(e){ return EDITION_LABELS[e]||e; }).join(', '))
+      + ' already in our database. We\'ll store this as a separate edition — both are valid.';
+  } else if(score >= 2 && dbEngagement < 20){
+    outcome     = 'challenger_better_low_engagement';
+    action      = 'queue_for_replacement';
+    bannerClass = 'qc-banner improve';
+    bannerIcon  = '⬆';
+    bannerMsg   = 'This upload appears <strong>higher quality</strong> than our existing version. '
+      + 'Since the existing version has low engagement, it\'s been queued for automatic replacement after a 48-hour review window.';
+  } else if(score >= 2 && dbEngagement >= 20){
+    outcome     = 'challenger_better_high_engagement';
+    action      = 'queue_for_human_review';
+    bannerClass = 'qc-banner improve';
+    bannerIcon  = '⬆';
+    bannerMsg   = 'This upload appears <strong>higher quality</strong> than our existing version, but that version has '
+      + dbEngagement + ' engagements. It\'s been flagged for human review before any replacement — all saved items will be preserved.';
+  } else if(score <= -2){
+    outcome     = 'challenger_worse';
+    action      = 'keep_existing';
+    bannerClass = 'qc-banner warning';
+    bannerIcon  = '⚠️';
+    bannerMsg   = 'Our existing version of this script appears <strong>more complete</strong>. '
+      + 'Your personal copy has been added to your library, but we\'re keeping the existing database version unchanged.';
+  } else {
+    outcome     = 'consistent';
+    action      = 'no_change';
+    bannerClass = 'qc-banner';
+    bannerIcon  = '✓';
+    bannerMsg   = 'This upload is <strong>consistent</strong> with our existing version. '
+      + 'Database quality confirmed. (Check ' + (dbQcCount+1) + ' of 5)';
+  }
+
+  return {
+    outcome, action, bannerClass, bannerIcon, bannerMsg, evidence,
+    uploadCount:    dbEntry.uploadCount + 1,
+    maxChecks:      5,
+    checksRemaining: Math.max(0, 5 - dbQcCount),
+    isDifferentEdition
+  };
+}
+
+function renderPDF(data,filename,dbEntry,qcResult,editionType,editionYear,editionNotes,customName,translator,fingerprintResult){
+  var id=data.identity||{}, mono=data.monologues||[], sc=data.scenes||[];
+  if(!mono.length&&!sc.length){
+    document.getElementById('pdf-res').innerHTML='<div class="empty"><div class="empty-icon">📄</div><p>No audition-suitable content found in this script.<br>Make sure the PDF contains readable text.</p></div>';
+    return;
+  }
+  var html='';
+  var isInDB = !!dbEntry;
+  var isCustom = isCustomEdition(editionType);
+  var effectiveEditionType = editionType || (id.detected_edition ? id.detected_edition : '');
+  
+  // Fingerprint verification banner — show first if there's a mismatch
+  if(fingerprintResult && fingerprintResult.status === 'mismatch'){
+    html += '<div class="qc-banner warning" style="margin-bottom:1rem">'+
+      '<span style="font-size:16px">⚠️</span>'+
+      '<div><strong>Identity verification failed.</strong> '+esc(fingerprintResult.message)+'</div>'+
+      '</div>';
+  } else if(fingerprintResult && fingerprintResult.status === 'verified'){
+    html += '<div class="fingerprint-check">'+
+      '<div class="fingerprint-row">'+
+        '<span class="fingerprint-label">Identity verification</span>'+
+        '<span class="fingerprint-status match">✓ Cast matches known work</span>'+
+      '</div>'+
+      (fingerprintResult.characters && fingerprintResult.characters.length ? 
+        '<div class="fingerprint-row">'+
+          '<span class="fingerprint-label">Characters detected</span>'+
+          '<span class="fingerprint-value">'+esc(fingerprintResult.characters.slice(0,5).join(', '))+(fingerprintResult.characters.length>5?'…':'')+'</span>'+
+        '</div>' : '')+
+      '</div>';
+  }
+  
+  // Custom edition banner — distinct from "in shared library" or "new contribution"
+  if(isCustom){
+    html += '<div class="lib-notice" style="border-left-color:var(--purple);background:var(--purple-light);">'+
+      '<div class="lib-notice-icon">🔒</div>'+
+      '<div class="lib-notice-text">'+
+      '<strong>Custom edition added to your private library.</strong> '+
+      (customName ? '<em>"'+esc(customName)+'"</em>' : 'This custom version') + ' will only appear in your own searches. '+
+      'It does <em>not</em> count toward your contribution total and does <em>not</em> affect the canonical entry for this work.'+
+      '</div></div>';
+  }
+
+  // Personal library / new contribution notice
+  if(isInDB && !isCustom){
+    var existingEditions=(dbEntry.editions||[]).map(function(e){ return EDITION_LABELS[e]||e; }).join(', ');
+    html+='<div class="lib-notice">'+
+      '<div class="lib-notice-icon">📚</div>'+
+      '<div class="lib-notice-text">'+
+      '<strong>'+(id.canonical_title||filename)+' is already in The Cast List library.</strong> '+
+      'Added to your personal collection — you have full access to all scenes and monologues below. '+
+      'This does <em>not</em> count toward your contribution total.<br>'+
+      '<span style="font-size:12px;color:var(--muted);">Existing editions in database: '+esc(existingEditions||'unlabeled')+
+      ' &nbsp;·&nbsp; '+dbEntry.engagementCount+' engagements &nbsp;·&nbsp; Quality checks: '+dbEntry.qualityChecks+'/5</span>'+
+      '</div></div>';
+  } else if(!isCustom){
+    html+='<div class="lib-notice" style="border-left-color:var(--teal);background:var(--teal-light);">'+
+      '<div class="lib-notice-icon">✨</div>'+
+      '<div class="lib-notice-text">'+
+      '<strong>New contribution!</strong> '+esc(id.canonical_title||filename)+' is not yet in our shared library. '+
+      'This upload counts as a contribution toward your unlimited search access.'+
+      '</div></div>';
+  }
+
+  // Quality check result
+  if(qcResult){
+    html+='<div class="'+esc(qcResult.bannerClass)+'">'+
+      '<span style="font-size:16px">'+qcResult.bannerIcon+'</span>'+
+      '<div><div style="margin-bottom:4px">'+qcResult.bannerMsg+'</div>';
+    if(qcResult.checksRemaining > 0 && !qcResult.isDifferentEdition){
+      html+='<div style="font-size:11px;opacity:0.75">Quality check '+qcResult.uploadCount+' of '+qcResult.maxChecks+' · '+qcResult.checksRemaining+' checks remaining before this title is fully verified</div>';
+    }
+    html+='</div></div>';
+
+    // Comparison table
+    if(qcResult.evidence && qcResult.evidence.length && qcResult.outcome !== 'edition_variance'){
+      html+='<table class="qc-table"><thead><tr><th>Signal</th><th>This upload</th><th>Database version</th></tr></thead><tbody>';
+      qcResult.evidence.forEach(function(ev){
+        var cls=ev.verdict==='better'?'better':ev.verdict==='worse'?'worse':'same';
+        var icon=ev.verdict==='better'?' ↑':ev.verdict==='worse'?' ↓':'';
+        html+='<tr><td>'+esc(ev.label)+'</td>'+
+          '<td class="'+cls+'">'+esc(String(ev.new_val))+icon+'</td>'+
+          '<td>'+esc(String(ev.db_val))+'</td></tr>';
+      });
+      html+='</tbody></table>';
+    }
+
+    // Edition variance: show distinct editions panel
+    if(qcResult.isDifferentEdition && dbEntry){
+      html+='<div class="edition-variance">'+
+        '<strong>📖 Edition tracking:</strong> The Cast List now has multiple editions of this title:<br>'+
+        '<div style="margin-top:6px">'+
+        (dbEntry.editions||[]).map(function(e){ return editionBadge(e,'',''); }).join('')+
+        editionBadge(effectiveEditionType, editionYear, '')+
+        ' <span style="font-size:12px;color:var(--purple);opacity:0.75">← this upload</span>'+
+        '</div></div>';
+    }
+    // Structural notes from Claude
+    if(id.structural_notes && id.structural_notes.length > 5){
+      html+='<div class="syn" style="font-size:12px;color:var(--muted);margin:6px 0">'+
+        '<strong>Structural notes:</strong> '+esc(id.structural_notes)+'</div>';
+    }
+  }
+
+  // Identity card
+  if(id.canonical_title){
+    var confBg=id.confidence==='high'?'bg-green':id.confidence==='medium'?'bg-amber':'bg-gray';
+    html+='<div class="card" style="border-left:3px solid var(--blue-mid);margin-bottom:1.25rem">'+
+      '<div class="ctop"><div>'+
+      '<div class="ctitle">'+esc(id.canonical_title)+'</div>'+
+      '<div class="csub">'+esc(id.canonical_playwright)+(id.year_published?' · '+esc(id.year_published):'')+'</div></div>'+
+      '<div class="bgs"><span class="bg '+confBg+'">'+esc(id.confidence)+' confidence</span>'+
+      (isInDB?'<span class="bg bg-teal">✓ In shared library</span>':'<span class="bg bg-green">✨ New contribution</span>')+
+      '</div></div>'+
+      (effectiveEditionType||editionYear||editionNotes?'<div style="margin:6px 0">'+editionBadge(effectiveEditionType,editionYear,editionNotes)+'</div>':'')+
+      (id.publisher?'<div class="syn"><strong>Publisher:</strong> '+esc(id.publisher)+(id.licensing_house?' · <strong>Licensing:</strong> '+esc(id.licensing_house):'')+'</div>':'')+
+      (id.reasoning?'<div class="syn" style="font-size:12px;color:var(--muted)"><strong>Identified by:</strong> '+esc(id.reasoning)+'</div>':'')+
+      '</div>';
+  }
+
+  // Monologues
+  if(mono.length){
+    html+='<div class="rh"><div class="rc">'+mono.length+' monologue'+(mono.length>1?'s':'')+' found in "'+esc(filename)+'"</div></div>';
+    mono.forEach(function(r,i){
+      var uid='pm'+i+'-'+Date.now();
+      html+='<div class="card">'+
+        '<div class="ctop"><div>'+
+        '<div class="ctitle">'+esc(r.character)+'<span class="ver-badge ver-source" style="margin-left:8px;font-size:11px;">📁 Your library</span></div>'+
+        '<div class="csub">'+esc(r.pageReference||'')+'</div></div>'+
+        '<div class="bgs"><span class="bg bg-blue">'+esc(r.toneLabel)+'</span><span class="bg bg-amber">'+esc(r.estimatedLength)+'</span></div></div>'+
+        (effectiveEditionType?'<div style="margin:4px 0">'+editionBadge(effectiveEditionType,editionYear,'')+'</div>':'')+
+        '<div class="igrid"><div class="iitem"><label>Age</label><span>'+esc(r.characterAge||'—')+'</span></div><div class="iitem"><label>Gender</label><span>'+esc(r.characterGender||'—')+'</span></div></div>'+
+        '<div class="syn"><strong>Character:</strong> '+esc(r.characterDescription)+'</div>'+
+        '<div class="syn"><strong>Monologue:</strong> '+esc(r.monologueSynopsis)+'</div>'+
+        '<div class="syn" style="background:var(--gold-light);border-radius:6px;padding:8px 10px;border-left:3px solid var(--gold)"><strong>Audition note:</strong> '+esc(r.auditionNotes)+'</div>'+
+        '<div class="cacts">'+
+        '<button class="obtn" onclick="sendPrompt(\'Give me detailed performance and audition tips for the '+esc(r.character)+' monologue from '+esc(id.canonical_title||filename)+(effectiveEditionType?' ('+esc(EDITION_LABELS[effectiveEditionType]||effectiveEditionType)+')':'')+'.\')">Performance tips ↗</button>'+
+        '<button class="svbtn" id="sv-'+uid+'" onclick="toggleSave({id:\''+uid+'\',type:\'monologue\',title:\''+esc(r.character)+' — '+esc(id.canonical_title||filename)+'\',sub:\''+esc(id.canonical_playwright||'')+' · '+esc(r.estimatedLength)+(effectiveEditionType?' · '+esc(EDITION_LABELS[effectiveEditionType]||effectiveEditionType):'')+'\'},\'sv-'+uid+'\')">⭐ Save</button>'+
+        '</div></div>';
+    });
+  }
+
+  // Scenes
+  if(sc.length){
+    html+='<div class="rh" style="margin-top:1.5rem"><div class="rc">'+sc.length+' scene'+(sc.length>1?'s':'')+' found in "'+esc(filename)+'"</div></div>';
+    sc.forEach(function(r,i){
+      var uid='ps'+i+'-'+Date.now();
+      var pills=(r.characters||[]).map(function(c){ return '<span class="pill">'+esc(c.name)+(c.age?' · '+esc(c.age):'')+(c.gender?' · '+esc(c.gender):'')+'</span>'; }).join('');
+      html+='<div class="card">'+
+        '<div class="ctop"><div>'+
+        '<div class="ctitle">'+esc(r.title)+'<span class="ver-badge ver-source" style="margin-left:8px;font-size:11px;">📁 Your library</span></div>'+
+        '<div class="csub">'+esc(r.pageReference||'')+'</div></div>'+
+        '<div class="bgs"><span class="bg bg-blue">'+esc(r.toneLabel)+'</span><span class="bg bg-amber">'+esc(r.estimatedLength)+'</span><span class="bg bg-gray">'+esc(r.characterCount)+' characters</span></div></div>'+
+        (effectiveEditionType?'<div style="margin:4px 0">'+editionBadge(effectiveEditionType,editionYear,'')+'</div>':'')+
+        '<div style="margin:8px 0">'+pills+'</div>'+
+        '<div class="syn"><strong>Scene:</strong> '+esc(r.sceneSynopsis)+'</div>'+
+        '<div class="syn"><strong>Dynamics:</strong> '+esc(r.dynamics)+'</div>'+
+        '<div class="syn" style="background:var(--gold-light);border-radius:6px;padding:8px 10px;border-left:3px solid var(--gold)"><strong>Teaching notes:</strong> '+esc(r.teachingNotes)+'</div>'+
+        '<div class="cacts">'+
+        '<button class="obtn" onclick="sendPrompt(\'Coaching notes for the scene from '+esc(id.canonical_title||filename)+(effectiveEditionType?' ('+esc(EDITION_LABELS[effectiveEditionType]||effectiveEditionType)+')':'')+' involving '+esc((r.characters||[]).map(function(c){ return c.name; }).join(' and '))+'.\')">Coaching notes ↗</button>'+
+        '<button class="svbtn" id="sv-'+uid+'" onclick="toggleSave({id:\''+uid+'\',type:\'scene\',title:\''+esc(r.title)+'\',sub:\''+esc(id.canonical_title||filename)+' · '+esc(r.estimatedLength)+(effectiveEditionType?' · '+esc(EDITION_LABELS[effectiveEditionType]||effectiveEditionType):'')+'\'},\'sv-'+uid+'\')">⭐ Save</button>'+
+        '</div></div>';
+    });
+  }
+
+  document.getElementById('pdf-res').innerHTML=html;
+}
+
+
+// ── CONTEXT BLOB for support submissions ───────────
+function gatherContextBlob(){
+  return {
+    url: window.location.href,
+    user_agent: navigator.userAgent,
+    timestamp: new Date().toISOString(),
+    active_tab: document.querySelector('.topnav-btn.active')?.dataset.tab,
+    credits_remaining: totalCredits(),
+    user_tier: userTier,
+    last_recent_searches: Object.keys(searchCache).slice(-3)
+  };
+}
+
+// ── CONTACT MODAL ─────────────────────────────────────
+document.getElementById('contactFab').addEventListener('click', function(){
+  trackEvent('contact_modal_opened');
+  document.getElementById('contactModal').classList.add('open');
+});
+document.getElementById('contactModalOverlay').addEventListener('click', function(){ document.getElementById('contactModal').classList.remove('open'); });
+document.getElementById('contactModalClose').addEventListener('click', function(){ document.getElementById('contactModal').classList.remove('open'); });
+
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var btn = document.getElementById('contactSubmitBtn');
+  btn.disabled = true; btn.textContent = 'Sending…';
+  // In production: POST to /api/contact with form data + gatherContextBlob()
+  trackEvent('contact_submitted', { type: document.getElementById('contactType').value, ctx: gatherContextBlob() });
+  setTimeout(function(){
+    document.getElementById('contactFormBody').style.display='none';
+    document.getElementById('contactSuccess').style.display='block';
+  }, 900);
+});
+
+document.getElementById('contactAnotherBtn').addEventListener('click', function(){
+  document.getElementById('contactForm').reset();
+  document.getElementById('contactFormBody').style.display='block';
+  document.getElementById('contactSuccess').style.display='none';
+  document.getElementById('contactSubmitBtn').disabled=false;
+  document.getElementById('contactSubmitBtn').textContent='Send message';
+  document.getElementById('contactModal').classList.remove('open');
+});
+
+// ── SHARE MODAL ─────────────────────────────────────
+function openShareModal(item){
+  document.getElementById('shareSubject').textContent = item.title;
+  // Generate a mock share URL — in production this calls /api/share to create the share token
+  var shareToken = 'sh_' + Math.random().toString(36).slice(2, 10);
+  var url = 'https://thecastlist.app/share/' + shareToken;
+  document.getElementById('shareLinkInput').value = url;
+  document.getElementById('shareModal').classList.add('open');
+  trackEvent('share_modal_opened', { item_id: item.id });
+}
+window.openShareModal = openShareModal;
+
+document.getElementById('copyLinkBtn').addEventListener('click', function(){
+  var input = document.getElementById('shareLinkInput');
+  input.select(); document.execCommand('copy');
+  var btn = this;
+  btn.textContent = '✓ Copied'; btn.classList.add('copied');
+  setTimeout(function(){ btn.textContent='Copy'; btn.classList.remove('copied'); }, 2000);
+});
+
+document.getElementById('shareEmailBtn').addEventListener('click', function(){
+  var url = document.getElementById('shareLinkInput').value;
+  var subj = document.getElementById('shareSubject').textContent;
+  window.location.href = 'mailto:?subject=Found%20on%20The%20Cast%20List&body=Take%20a%20look%20at%20'+encodeURIComponent(subj)+':%20'+encodeURIComponent(url);
+});
+document.getElementById('shareSmsBtn').addEventListener('click', function(){
+  var url = document.getElementById('shareLinkInput').value;
+  var subj = document.getElementById('shareSubject').textContent;
+  window.location.href = 'sms:?body='+encodeURIComponent(subj+': '+url);
+});
+
+// ── CORRECTIONS MODAL ───────────────────────────────
+function openCorrectModal(item){
+  document.getElementById('correctSubject').textContent = item.title;
+  document.getElementById('correctFormBody').style.display = 'block';
+  document.getElementById('correctSuccess').style.display = 'none';
+  document.getElementById('correctField').value = '';
+  document.getElementById('correctNewValue').value = '';
+  document.getElementById('correctReasoning').value = '';
+  document.getElementById('correctSubmitBtn').disabled = false;
+  document.getElementById('correctSubmitBtn').textContent = 'Submit correction';
+  document.getElementById('correctModal').classList.add('open');
+  trackEvent('correction_modal_opened', { item_id: item.id });
+}
+window.openCorrectModal = openCorrectModal;
+
+document.getElementById('correctSubmitBtn').addEventListener('click', function(){
+  var field = document.getElementById('correctField').value;
+  var newVal = document.getElementById('correctNewValue').value.trim();
+  var reasoning = document.getElementById('correctReasoning').value.trim();
+  if(!field || !newVal || !reasoning){
+    alert('Please fill in all three fields so reviewers can act on your correction.');
+    return;
+  }
+  this.disabled = true;
+  this.textContent = 'Submitting…';
+  trackEvent('correction_submitted', { field: field });
+  setTimeout(function(){
+    document.getElementById('correctFormBody').style.display='none';
+    document.getElementById('correctSuccess').style.display='block';
+  }, 700);
+});
+
+// Generic close-on-click for modals with data-close
+document.querySelectorAll('[data-close]').forEach(function(el){
+  el.addEventListener('click', function(){
+    var target = el.getAttribute('data-close');
+    document.getElementById(target).classList.remove('open');
+  });
+});
+
+})();
+});
+</script>
+
+<!-- CONTACT FAB -->
+<button class="contact-fab" id="contactFab" title="Report a problem or suggest a feature">💬</button>
+
+<!-- SHARE MODAL -->
+<div class="modal-wrap" id="shareModal">
+  <div class="modal-overlay" data-close="shareModal"></div>
+  <div class="modal">
+    <div class="modal-header">
+      <div>
+        <div class="modal-title">Share this with someone</div>
+        <div class="modal-sub" id="shareSubject">—</div>
+      </div>
+      <button class="modal-close" data-close="shareModal">✕</button>
+    </div>
+    <div class="form-group">
+      <label>Shareable link</label>
+      <div class="share-link-box">
+        <input type="text" class="share-link-input" id="shareLinkInput" readonly>
+        <button class="copy-btn" id="copyLinkBtn">Copy</button>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group" style="flex:1">
+        <button class="submit-btn" id="shareEmailBtn" style="background:var(--white);color:var(--blue);border:1px solid var(--blue)">📧 Email</button>
+      </div>
+      <div class="form-group" style="flex:1">
+        <button class="submit-btn" id="shareSmsBtn" style="background:var(--white);color:var(--blue);border:1px solid var(--blue)">💬 Text</button>
+      </div>
+    </div>
+    <div class="share-note">
+      <strong>What gets shared:</strong> Recipients can view the play/monologue/scene <em>analysis</em> — character details, synopsis, audition notes, length, and metadata. <strong>No script text or PDFs are shared</strong> (copyright protection).<br><br>
+      Non-registered viewers get one free preview. To explore further, they'll be invited to create a free account.
+    </div>
+  </div>
+</div>
+
+<!-- CORRECTIONS MODAL -->
+<div class="modal-wrap" id="correctModal">
+  <div class="modal-overlay" data-close="correctModal"></div>
+  <div class="modal">
+    <div class="modal-header">
+      <div>
+        <div class="modal-title">Suggest a correction</div>
+        <div class="modal-sub" id="correctSubject">—</div>
+      </div>
+      <button class="modal-close" data-close="correctModal">✕</button>
+    </div>
+    <div id="correctFormBody">
+      <div class="form-group">
+        <label>What needs fixing?</label>
+        <select id="correctField">
+          <option value="">Select the field…</option>
+          <option value="title">Play / work title</option>
+          <option value="playwright">Playwright / writer</option>
+          <option value="character_age">Character age</option>
+          <option value="character_gender">Character gender</option>
+          <option value="character_race">Character race / ethnicity</option>
+          <option value="length">Estimated length</option>
+          <option value="synopsis">Synopsis or description</option>
+          <option value="tone">Tone classification</option>
+          <option value="content_rating">Content rating</option>
+          <option value="publisher">Publisher / licensing info</option>
+          <option value="edition">Edition designation</option>
+          <option value="other">Other (describe below)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Correct value</label>
+        <input type="text" id="correctNewValue" placeholder="What should this say?">
+      </div>
+      <div class="form-group">
+        <label>Source / why you know</label>
+        <textarea id="correctReasoning" placeholder="e.g. I performed this monologue in 2023 — it timed out at 3 minutes, not 2; or: the published edition lists Amanda as 'middle-aged,' not 'late 30s'…" style="min-height:90px"></textarea>
+      </div>
+      <button type="button" class="submit-btn" id="correctSubmitBtn">Submit correction</button>
+      <div style="font-size:11px;color:var(--muted);margin-top:10px;line-height:1.5">
+        Corrections go to a community review queue. Approved corrections earn you 3 credits.
+      </div>
+    </div>
+    <div id="correctSuccess" style="display:none">
+      <div class="form-success">
+        <div class="form-success-icon">✅</div>
+        <div class="form-success-title">Correction submitted</div>
+        <div class="form-success-sub">A reviewer will check this within a few days. If approved, you'll earn 3 credits.</div>
+        <button class="obtn" data-close="correctModal" style="margin-top:1.5rem">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT MODAL -->
+<div class="modal-wrap" id="contactModal">
+  <div class="modal-overlay" id="contactModalOverlay"></div>
+  <div class="modal">
+    <div class="modal-header">
+      <div>
+        <div class="modal-title">Get in touch</div>
+        <div class="modal-sub">Report a problem, suggest a feature, or flag a content issue.</div>
+      </div>
+      <button class="modal-close" id="contactModalClose">✕</button>
+    </div>
+    <div id="contactFormBody">
+      <form id="contactForm">
+        <div class="form-row">
+          <div class="form-group"><label>Name (optional)</label><input type="text" placeholder="Your name"></div>
+          <div class="form-group"><label>Email (optional)</label><input type="email" placeholder="your@email.com"></div>
+        </div>
+        <div class="form-group">
+          <label>Type of message</label>
+          <select id="contactType">
+            <option value="">Select one…</option>
+            <option value="bug">🐛 Bug report</option>
+            <option value="feature">💡 Feature suggestion</option>
+            <option value="content">📖 Content issue (wrong info, bad analysis)</option>
+            <option value="duplicate">🔁 Duplicate or misidentified script</option>
+            <option value="other">💬 Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Tell us what you noticed or what you'd like to see…" required></textarea>
+        </div>
+        <div class="form-group" style="margin-bottom:0">
+          <button type="submit" class="submit-btn" id="contactSubmitBtn">Send message</button>
+        </div>
+      </form>
+    </div>
+    <div id="contactSuccess" style="display:none">
+      <div class="form-success">
+        <div class="form-success-icon">✅</div>
+        <div class="form-success-title">Message received</div>
+        <div class="form-success-sub">Thank you — we review every submission and use your feedback to improve The Cast List.</div>
+        <button class="obtn" id="contactAnotherBtn" style="margin-top:1.5rem">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
